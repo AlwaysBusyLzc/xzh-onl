@@ -1,0 +1,1417 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\AABBTree\AABBTreeBuilder.cpp">
+      <Filter>AABBTree</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Compute\ComputeSystem.cpp">
+      <Filter>Compute</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\Color.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\Factory.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\IssueReporting.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\JobSystemSingleThreaded.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\JobSystemThreadPool.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\JobSystemWithBarrier.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\LinearCurve.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\Memory.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\Profiler.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\RTTI.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\Semaphore.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\StringTools.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\TickCounter.cpp">
+      <Filter>Core</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\ConvexHullBuilder.cpp">
+      <Filter>Geometry</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\ConvexHullBuilder2D.cpp">
+      <Filter>Geometry</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\Indexify.cpp">
+      <Filter>Geometry</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\OrientedBox.cpp">
+      <Filter>Geometry</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\Vec3.cpp">
+      <Filter>Math</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\ObjectStream\SerializableObject.cpp">
+      <Filter>ObjectStream</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Body\Body.cpp">
+      <Filter>Physics\Body</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Body\BodyCreationSettings.cpp">
+      <Filter>Physics\Body</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Body\BodyInterface.cpp">
+      <Filter>Physics\Body</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Body\BodyManager.cpp">
+      <Filter>Physics\Body</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Body\MassProperties.cpp">
+      <Filter>Physics\Body</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Body\MotionProperties.cpp">
+      <Filter>Physics\Body</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Character\Character.cpp">
+      <Filter>Physics\Character</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Character\CharacterBase.cpp">
+      <Filter>Physics\Character</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Character\CharacterVirtual.cpp">
+      <Filter>Physics\Character</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\BroadPhase\BroadPhase.cpp">
+      <Filter>Physics\Collision\BroadPhase</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\BroadPhase\BroadPhaseBruteForce.cpp">
+      <Filter>Physics\Collision\BroadPhase</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\BroadPhase\BroadPhaseQuadTree.cpp">
+      <Filter>Physics\Collision\BroadPhase</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\BroadPhase\QuadTree.cpp">
+      <Filter>Physics\Collision\BroadPhase</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\CastConvexVsTriangles.cpp">
+      <Filter>Physics\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\CastSphereVsTriangles.cpp">
+      <Filter>Physics\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\CollideConvexVsTriangles.cpp">
+      <Filter>Physics\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\CollideSphereVsTriangles.cpp">
+      <Filter>Physics\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\CollisionDispatch.cpp">
+      <Filter>Physics\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\CollisionGroup.cpp">
+      <Filter>Physics\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\EstimateCollisionResponse.cpp">
+      <Filter>Physics\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\GroupFilter.cpp">
+      <Filter>Physics\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\GroupFilterTable.cpp">
+      <Filter>Physics\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\ManifoldBetweenTwoFaces.cpp">
+      <Filter>Physics\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\NarrowPhaseQuery.cpp">
+      <Filter>Physics\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\NarrowPhaseStats.cpp">
+      <Filter>Physics\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\PhysicsMaterial.cpp">
+      <Filter>Physics\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\PhysicsMaterialSimple.cpp">
+      <Filter>Physics\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\BoxShape.cpp">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\CapsuleShape.cpp">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\CompoundShape.cpp">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\ConvexHullShape.cpp">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\ConvexShape.cpp">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\CylinderShape.cpp">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\DecoratedShape.cpp">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\EmptyShape.cpp">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\HeightFieldShape.cpp">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\MeshShape.cpp">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\MutableCompoundShape.cpp">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\OffsetCenterOfMassShape.cpp">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\PlaneShape.cpp">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\RotatedTranslatedShape.cpp">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\ScaledShape.cpp">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\Shape.cpp">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\SphereShape.cpp">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\StaticCompoundShape.cpp">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\TaperedCapsuleShape.cpp">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\TaperedCylinderShape.cpp">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\TriangleShape.cpp">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\TransformedShape.cpp">
+      <Filter>Physics\Collision</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\ConeConstraint.cpp">
+      <Filter>Physics\Constraints</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\Constraint.cpp">
+      <Filter>Physics\Constraints</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\ConstraintManager.cpp">
+      <Filter>Physics\Constraints</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\ContactConstraintManager.cpp">
+      <Filter>Physics\Constraints</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\DistanceConstraint.cpp">
+      <Filter>Physics\Constraints</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\FixedConstraint.cpp">
+      <Filter>Physics\Constraints</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\GearConstraint.cpp">
+      <Filter>Physics\Constraints</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\HingeConstraint.cpp">
+      <Filter>Physics\Constraints</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\MotorSettings.cpp">
+      <Filter>Physics\Constraints</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\PathConstraint.cpp">
+      <Filter>Physics\Constraints</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\PathConstraintPath.cpp">
+      <Filter>Physics\Constraints</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\PathConstraintPathHermite.cpp">
+      <Filter>Physics\Constraints</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\PointConstraint.cpp">
+      <Filter>Physics\Constraints</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\PulleyConstraint.cpp">
+      <Filter>Physics\Constraints</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\RackAndPinionConstraint.cpp">
+      <Filter>Physics\Constraints</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\SixDOFConstraint.cpp">
+      <Filter>Physics\Constraints</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\SliderConstraint.cpp">
+      <Filter>Physics\Constraints</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\SpringSettings.cpp">
+      <Filter>Physics\Constraints</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\SwingTwistConstraint.cpp">
+      <Filter>Physics\Constraints</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\TwoBodyConstraint.cpp">
+      <Filter>Physics\Constraints</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\DeterminismLog.cpp">
+      <Filter>Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Hair\Hair.cpp">
+      <Filter>Physics\Hair</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Hair\HairSettings.cpp">
+      <Filter>Physics\Hair</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Hair\HairShaders.cpp">
+      <Filter>Physics\Hair</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Hair\RegisterHair.cpp">
+      <Filter>Physics\Hair</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\IslandBuilder.cpp">
+      <Filter>Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\LargeIslandSplitter.cpp">
+      <Filter>Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\PhysicsScene.cpp">
+      <Filter>Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\PhysicsSystem.cpp">
+      <Filter>Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\PhysicsUpdateContext.cpp">
+      <Filter>Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Ragdoll\Ragdoll.cpp">
+      <Filter>Physics\Ragdoll</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\SoftBody\SoftBodyCreationSettings.cpp">
+      <Filter>Physics\SoftBody</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\SoftBody\SoftBodyMotionProperties.cpp">
+      <Filter>Physics\SoftBody</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\SoftBody\SoftBodyShape.cpp">
+      <Filter>Physics\SoftBody</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\SoftBody\SoftBodySharedSettings.cpp">
+      <Filter>Physics\SoftBody</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\StateRecorderImpl.cpp">
+      <Filter>Physics</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Vehicle\MotorcycleController.cpp">
+      <Filter>Physics\Vehicle</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Vehicle\TrackedVehicleController.cpp">
+      <Filter>Physics\Vehicle</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Vehicle\VehicleAntiRollBar.cpp">
+      <Filter>Physics\Vehicle</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Vehicle\VehicleCollisionTester.cpp">
+      <Filter>Physics\Vehicle</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Vehicle\VehicleConstraint.cpp">
+      <Filter>Physics\Vehicle</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Vehicle\VehicleController.cpp">
+      <Filter>Physics\Vehicle</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Vehicle\VehicleDifferential.cpp">
+      <Filter>Physics\Vehicle</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Vehicle\VehicleEngine.cpp">
+      <Filter>Physics\Vehicle</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Vehicle\VehicleTrack.cpp">
+      <Filter>Physics\Vehicle</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Vehicle\VehicleTransmission.cpp">
+      <Filter>Physics\Vehicle</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Vehicle\Wheel.cpp">
+      <Filter>Physics\Vehicle</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Vehicle\WheeledVehicleController.cpp">
+      <Filter>Physics\Vehicle</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\RegisterTypes.cpp" />
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Renderer\DebugRenderer.cpp">
+      <Filter>Renderer</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Renderer\DebugRendererPlayback.cpp">
+      <Filter>Renderer</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Renderer\DebugRendererRecorder.cpp">
+      <Filter>Renderer</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Renderer\DebugRendererSimple.cpp">
+      <Filter>Renderer</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Skeleton\SkeletalAnimation.cpp">
+      <Filter>Skeleton</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Skeleton\Skeleton.cpp">
+      <Filter>Skeleton</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Skeleton\SkeletonMapper.cpp">
+      <Filter>Skeleton</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Skeleton\SkeletonPose.cpp">
+      <Filter>Skeleton</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\TriangleSplitter\TriangleSplitter.cpp">
+      <Filter>TriangleSplitter</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\TriangleSplitter\TriangleSplitterBinning.cpp">
+      <Filter>TriangleSplitter</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\TriangleSplitter\TriangleSplitterMean.cpp">
+      <Filter>TriangleSplitter</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\AABBTree\AABBTreeBuilder.h">
+      <Filter>AABBTree</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\AABBTree\AABBTreeToBuffer.h">
+      <Filter>AABBTree</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\AABBTree\NodeCodec\NodeCodecQuadTreeHalfFloat.h">
+      <Filter>AABBTree\NodeCodec</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\AABBTree\TriangleCodec\TriangleCodecIndexed8BitPackSOA4Flags.h">
+      <Filter>AABBTree\TriangleCodec</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\ConfigurationString.h" />
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Compute\ComputeBuffer.h">
+      <Filter>Compute</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Compute\ComputeQueue.h">
+      <Filter>Compute</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Compute\ComputeSystem.h">
+      <Filter>Compute</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Compute\ComputeShader.h">
+      <Filter>Compute</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\ARMNeon.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\RISCVVector.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\Array.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\Atomics.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\BinaryHeap.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\ByteBuffer.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\Color.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\Core.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\Factory.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\FixedSizeFreeList.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\FixedSizeFreeList.inl">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\FPControlWord.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\FPException.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\FPFlushDenormals.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\HashCombine.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\HashTable.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\IncludeWindows.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\InsertionSort.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\IssueReporting.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\JobSystem.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\JobSystem.inl">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\JobSystemSingleThreaded.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\JobSystemThreadPool.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\JobSystemWithBarrier.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\LinearCurve.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\LockFreeHashMap.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\LockFreeHashMap.inl">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\LSANSuppressions.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\Memory.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\Mutex.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\MutexArray.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\NonCopyable.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\ObjectToIDMap.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\Prefetch.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\Profiler.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\Profiler.inl">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\QuickSort.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\Reference.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\Result.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\RTTI.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\ScopeExit.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\Semaphore.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\StaticArray.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\STLAlignedAllocator.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\STLAllocator.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\STLLocalAllocator.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\STLTempAllocator.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\StreamIn.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\StreamOut.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\StreamUtils.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\StreamWrapper.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\StridedPtr.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\StringTools.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\TempAllocator.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\TickCounter.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\UnorderedMap.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\UnorderedMapFwd.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\UnorderedSet.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Core\UnorderedSetFwd.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\AABox.h">
+      <Filter>Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\AABox4.h">
+      <Filter>Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\ClipPoly.h">
+      <Filter>Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\ClosestPoint.h">
+      <Filter>Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\ConvexHullBuilder.h">
+      <Filter>Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\ConvexHullBuilder2D.h">
+      <Filter>Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\ConvexSupport.h">
+      <Filter>Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\Ellipse.h">
+      <Filter>Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\EPAConvexHullBuilder.h">
+      <Filter>Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\EPAPenetrationDepth.h">
+      <Filter>Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\GJKClosestPoint.h">
+      <Filter>Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\IndexedTriangle.h">
+      <Filter>Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\Indexify.h">
+      <Filter>Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\MortonCode.h">
+      <Filter>Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\OrientedBox.h">
+      <Filter>Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\Plane.h">
+      <Filter>Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\RayAABox.h">
+      <Filter>Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\RayCapsule.h">
+      <Filter>Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\RayCylinder.h">
+      <Filter>Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\RaySphere.h">
+      <Filter>Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\RayTriangle.h">
+      <Filter>Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\Sphere.h">
+      <Filter>Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Geometry\Triangle.h">
+      <Filter>Geometry</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Jolt.h" />
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\BVec16.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\BVec16.inl">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\DMat44.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\DMat44.inl">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\Double3.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\DVec3.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\DVec3.inl">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\DynMatrix.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\EigenValueSymmetric.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\FindRoot.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\Float2.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\Float3.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\Float4.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\GaussianElimination.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\HalfFloat.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\Mat44.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\Mat44.inl">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\Math.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\MathTypes.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\Matrix.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\Quat.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\Quat.inl">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\Real.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\Swizzle.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\Trigonometry.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\UVec4.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\UVec4.inl">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\Vec3.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\Vec3.inl">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\Vec4.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\Vec4.inl">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Math\Vector.h">
+      <Filter>Math</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\ObjectStream\ObjectStream.h">
+      <Filter>ObjectStream</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\ObjectStream\SerializableAttribute.h">
+      <Filter>ObjectStream</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\ObjectStream\SerializableAttributeEnum.h">
+      <Filter>ObjectStream</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\ObjectStream\SerializableAttributeTyped.h">
+      <Filter>ObjectStream</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\ObjectStream\SerializableObject.h">
+      <Filter>ObjectStream</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\ObjectStream\TypeDeclarations.h">
+      <Filter>ObjectStream</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Body\AllowedDOFs.h">
+      <Filter>Physics\Body</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Body\Body.h">
+      <Filter>Physics\Body</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Body\Body.inl">
+      <Filter>Physics\Body</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Body\BodyAccess.h">
+      <Filter>Physics\Body</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Body\BodyActivationListener.h">
+      <Filter>Physics\Body</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Body\BodyCreationSettings.h">
+      <Filter>Physics\Body</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Body\BodyFilter.h">
+      <Filter>Physics\Body</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Body\BodyID.h">
+      <Filter>Physics\Body</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Body\BodyInterface.h">
+      <Filter>Physics\Body</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Body\BodyLock.h">
+      <Filter>Physics\Body</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Body\BodyLockInterface.h">
+      <Filter>Physics\Body</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Body\BodyLockMulti.h">
+      <Filter>Physics\Body</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Body\BodyManager.h">
+      <Filter>Physics\Body</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Body\BodyPair.h">
+      <Filter>Physics\Body</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Body\BodyType.h">
+      <Filter>Physics\Body</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Body\MassProperties.h">
+      <Filter>Physics\Body</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Body\MotionProperties.h">
+      <Filter>Physics\Body</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Body\MotionProperties.inl">
+      <Filter>Physics\Body</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Body\MotionQuality.h">
+      <Filter>Physics\Body</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Body\MotionType.h">
+      <Filter>Physics\Body</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Character\Character.h">
+      <Filter>Physics\Character</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Character\CharacterBase.h">
+      <Filter>Physics\Character</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Character\CharacterID.h">
+      <Filter>Physics\Character</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Character\CharacterVirtual.h">
+      <Filter>Physics\Character</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\AABoxCast.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\ActiveEdgeMode.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\ActiveEdges.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\BackFaceMode.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\BroadPhase\BroadPhase.h">
+      <Filter>Physics\Collision\BroadPhase</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\BroadPhase\BroadPhaseBruteForce.h">
+      <Filter>Physics\Collision\BroadPhase</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\BroadPhase\BroadPhaseLayer.h">
+      <Filter>Physics\Collision\BroadPhase</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\BroadPhase\BroadPhaseLayerInterfaceMask.h">
+      <Filter>Physics\Collision\BroadPhase</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\BroadPhase\BroadPhaseLayerInterfaceTable.h">
+      <Filter>Physics\Collision\BroadPhase</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\BroadPhase\BroadPhaseQuadTree.h">
+      <Filter>Physics\Collision\BroadPhase</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\BroadPhase\BroadPhaseQuery.h">
+      <Filter>Physics\Collision\BroadPhase</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\BroadPhase\ObjectVsBroadPhaseLayerFilterMask.h">
+      <Filter>Physics\Collision\BroadPhase</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\BroadPhase\ObjectVsBroadPhaseLayerFilterTable.h">
+      <Filter>Physics\Collision\BroadPhase</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\BroadPhase\QuadTree.h">
+      <Filter>Physics\Collision\BroadPhase</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\CastConvexVsTriangles.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\CastResult.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\CastSphereVsTriangles.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\CollectFacesMode.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\CollideConvexVsTriangles.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\CollidePointResult.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\CollideShape.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\CollideShapeVsShapePerLeaf.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\CollideSoftBodyVertexIterator.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\CollideSoftBodyVerticesVsTriangles.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\CollideSphereVsTriangles.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\CollisionCollector.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\CollisionCollectorImpl.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\CollisionDispatch.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\CollisionGroup.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\ContactListener.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\EstimateCollisionResponse.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\GroupFilter.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\GroupFilterTable.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\InternalEdgeRemovingCollector.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\ManifoldBetweenTwoFaces.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\NarrowPhaseQuery.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\NarrowPhaseStats.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\ObjectLayer.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\ObjectLayerPairFilterMask.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\ObjectLayerPairFilterTable.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\PhysicsMaterial.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\PhysicsMaterialSimple.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\RayCast.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\BoxShape.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\CapsuleShape.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\CompoundShape.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\CompoundShapeVisitors.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\ConvexHullShape.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\ConvexShape.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\CylinderShape.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\DecoratedShape.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\EmptyShape.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\GetTrianglesContext.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\HeightFieldShape.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\MeshShape.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\MutableCompoundShape.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\OffsetCenterOfMassShape.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\PlaneShape.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\PolyhedronSubmergedVolumeCalculator.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\RotatedTranslatedShape.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\ScaledShape.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\ScaleHelpers.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\Shape.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\SphereShape.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\StaticCompoundShape.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\SubShapeID.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\SubShapeIDPair.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\TaperedCapsuleShape.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\TaperedCylinderShape.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\TriangleShape.h">
+      <Filter>Physics\Collision\Shape</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\ShapeCast.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\ShapeFilter.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\SimShapeFilter.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\SimShapeFilterWrapper.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\SortReverseAndStore.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\TransformedShape.h">
+      <Filter>Physics\Collision</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\CalculateSolverSteps.h">
+      <Filter>Physics\Constraints</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\ConeConstraint.h">
+      <Filter>Physics\Constraints</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\Constraint.h">
+      <Filter>Physics\Constraints</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\ConstraintManager.h">
+      <Filter>Physics\Constraints</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\ConstraintPart\AngleConstraintPart.h">
+      <Filter>Physics\Constraints\ConstraintPart</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\ConstraintPart\AngularFrictionConstraintPart.h">
+      <Filter>Physics\Constraints\ConstraintPart</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\ConstraintPart\AxisConstraintPart.h">
+      <Filter>Physics\Constraints\ConstraintPart</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\ConstraintPart\ContactConstraintPart.h">
+      <Filter>Physics\Constraints\ConstraintPart</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\ConstraintPart\DualAxisConstraintPart.h">
+      <Filter>Physics\Constraints\ConstraintPart</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\ConstraintPart\GearConstraintPart.h">
+      <Filter>Physics\Constraints\ConstraintPart</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\ConstraintPart\HingeRotationConstraintPart.h">
+      <Filter>Physics\Constraints\ConstraintPart</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\ConstraintPart\IndependentAxisConstraintPart.h">
+      <Filter>Physics\Constraints\ConstraintPart</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\ConstraintPart\PointConstraintPart.h">
+      <Filter>Physics\Constraints\ConstraintPart</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\ConstraintPart\RackAndPinionConstraintPart.h">
+      <Filter>Physics\Constraints\ConstraintPart</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\ConstraintPart\RotationEulerConstraintPart.h">
+      <Filter>Physics\Constraints\ConstraintPart</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\ConstraintPart\RotationQuatConstraintPart.h">
+      <Filter>Physics\Constraints\ConstraintPart</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\ConstraintPart\SpringPart.h">
+      <Filter>Physics\Constraints\ConstraintPart</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\ConstraintPart\SwingTwistConstraintPart.h">
+      <Filter>Physics\Constraints\ConstraintPart</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\ContactConstraintManager.h">
+      <Filter>Physics\Constraints</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\DistanceConstraint.h">
+      <Filter>Physics\Constraints</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\FixedConstraint.h">
+      <Filter>Physics\Constraints</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\GearConstraint.h">
+      <Filter>Physics\Constraints</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\HingeConstraint.h">
+      <Filter>Physics\Constraints</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\MotorSettings.h">
+      <Filter>Physics\Constraints</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\PathConstraint.h">
+      <Filter>Physics\Constraints</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\PathConstraintPath.h">
+      <Filter>Physics\Constraints</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\PathConstraintPathHermite.h">
+      <Filter>Physics\Constraints</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\PointConstraint.h">
+      <Filter>Physics\Constraints</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\PulleyConstraint.h">
+      <Filter>Physics\Constraints</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\RackAndPinionConstraint.h">
+      <Filter>Physics\Constraints</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\SixDOFConstraint.h">
+      <Filter>Physics\Constraints</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\SliderConstraint.h">
+      <Filter>Physics\Constraints</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\SpringSettings.h">
+      <Filter>Physics\Constraints</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\SwingTwistConstraint.h">
+      <Filter>Physics\Constraints</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Constraints\TwoBodyConstraint.h">
+      <Filter>Physics\Constraints</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\DeterminismLog.h">
+      <Filter>Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\EActivation.h">
+      <Filter>Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\EPhysicsUpdateError.h">
+      <Filter>Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Hair\Hair.h">
+      <Filter>Physics\Hair</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Hair\HairSettings.h">
+      <Filter>Physics\Hair</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Hair\HairShaders.h">
+      <Filter>Physics\Hair</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Hair\RegisterHair.h">
+      <Filter>Physics\Hair</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\IslandBuilder.h">
+      <Filter>Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\LargeIslandSplitter.h">
+      <Filter>Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\PhysicsLock.h">
+      <Filter>Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\PhysicsScene.h">
+      <Filter>Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\PhysicsSettings.h">
+      <Filter>Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\PhysicsStepListener.h">
+      <Filter>Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\PhysicsSystem.h">
+      <Filter>Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\PhysicsUpdateContext.h">
+      <Filter>Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Ragdoll\Ragdoll.h">
+      <Filter>Physics\Ragdoll</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\SoftBody\SoftBodyContactListener.h">
+      <Filter>Physics\SoftBody</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\SoftBody\SoftBodyCreationSettings.h">
+      <Filter>Physics\SoftBody</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\SoftBody\SoftBodyManifold.h">
+      <Filter>Physics\SoftBody</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\SoftBody\SoftBodyMotionProperties.h">
+      <Filter>Physics\SoftBody</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\SoftBody\SoftBodyShape.h">
+      <Filter>Physics\SoftBody</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\SoftBody\SoftBodySharedSettings.h">
+      <Filter>Physics\SoftBody</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\SoftBody\SoftBodyUpdateContext.h">
+      <Filter>Physics\SoftBody</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\SoftBody\SoftBodyVertex.h">
+      <Filter>Physics\SoftBody</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\StateRecorder.h">
+      <Filter>Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\StateRecorderImpl.h">
+      <Filter>Physics</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Vehicle\MotorcycleController.h">
+      <Filter>Physics\Vehicle</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Vehicle\TrackedVehicleController.h">
+      <Filter>Physics\Vehicle</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Vehicle\VehicleAntiRollBar.h">
+      <Filter>Physics\Vehicle</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Vehicle\VehicleCollisionTester.h">
+      <Filter>Physics\Vehicle</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Vehicle\VehicleConstraint.h">
+      <Filter>Physics\Vehicle</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Vehicle\VehicleController.h">
+      <Filter>Physics\Vehicle</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Vehicle\VehicleDifferential.h">
+      <Filter>Physics\Vehicle</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Vehicle\VehicleEngine.h">
+      <Filter>Physics\Vehicle</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Vehicle\VehicleTrack.h">
+      <Filter>Physics\Vehicle</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Vehicle\VehicleTransmission.h">
+      <Filter>Physics\Vehicle</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Vehicle\Wheel.h">
+      <Filter>Physics\Vehicle</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Vehicle\WheeledVehicleController.h">
+      <Filter>Physics\Vehicle</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\RegisterTypes.h" />
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Renderer\DebugRenderer.h">
+      <Filter>Renderer</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Renderer\DebugRendererPlayback.h">
+      <Filter>Renderer</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Renderer\DebugRendererRecorder.h">
+      <Filter>Renderer</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Renderer\DebugRendererSimple.h">
+      <Filter>Renderer</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Skeleton\SkeletalAnimation.h">
+      <Filter>Skeleton</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Skeleton\Skeleton.h">
+      <Filter>Skeleton</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Skeleton\SkeletonMapper.h">
+      <Filter>Skeleton</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Skeleton\SkeletonPose.h">
+      <Filter>Skeleton</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\TriangleSplitter\TriangleSplitter.h">
+      <Filter>TriangleSplitter</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\TriangleSplitter\TriangleSplitterBinning.h">
+      <Filter>TriangleSplitter</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\TriangleSplitter\TriangleSplitterMean.h">
+      <Filter>TriangleSplitter</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Natvis Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Jolt.natvis" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Jolt.cmake" />
+    <None Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics\Jolt\Physics\Collision\Shape\TaperedCapsuleShape.gliffy">
+      <Filter>Physics\Collision\Shape</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="AABBTree">
+      <UniqueIdentifier>{7EDBBE6A-A83E-305C-9333-33CF90E519AD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AABBTree\NodeCodec">
+      <UniqueIdentifier>{3E61C309-B344-3DEA-8537-B3FBD0B09B8C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="AABBTree\TriangleCodec">
+      <UniqueIdentifier>{F204C0DC-1991-324A-9730-6CD2BF669B2B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Compute">
+      <UniqueIdentifier>{AD3E7641-48A3-34F2-A996-AAD395F379C4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core">
+      <UniqueIdentifier>{A7D4D1AE-13E2-3CE5-B7BD-CD4BCC23C9D8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Geometry">
+      <UniqueIdentifier>{255C068F-1154-3178-B8E3-FA79A54B7A5A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Math">
+      <UniqueIdentifier>{F1F391BA-3C3F-3ECA-B8EC-4A71FFD031AB}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ObjectStream">
+      <UniqueIdentifier>{939DA697-7EA0-3E57-A00D-16CB5078864F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Physics">
+      <UniqueIdentifier>{F895E985-DC08-3FCA-AC2C-A3B79B0D8241}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Physics\Body">
+      <UniqueIdentifier>{A0116B56-8D7C-3038-B508-EB4558DBEE92}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Physics\Character">
+      <UniqueIdentifier>{046B7996-8166-3C4B-AB7C-86113D4BAE94}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Physics\Collision">
+      <UniqueIdentifier>{2A13D648-1CAE-37EF-B10F-775CA15111F6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Physics\Collision\BroadPhase">
+      <UniqueIdentifier>{5FEA222D-2164-3506-BD61-6A601AD529A1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Physics\Collision\Shape">
+      <UniqueIdentifier>{D00EEBA1-0A73-3257-B2BB-8E38A06E4274}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Physics\Constraints">
+      <UniqueIdentifier>{41DDE286-1650-3CBB-B377-B9D3B216C4C8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Physics\Constraints\ConstraintPart">
+      <UniqueIdentifier>{64F816BF-FDCF-301A-A961-067EADD5AA33}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Physics\Hair">
+      <UniqueIdentifier>{2C4B74E6-2257-3690-8E5C-EB9CE6AF3DE9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Physics\Ragdoll">
+      <UniqueIdentifier>{E86567D1-C3A2-3B18-9964-A01F6723C2C4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Physics\SoftBody">
+      <UniqueIdentifier>{57B77EC8-3B77-3B39-835F-016D985F1B73}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Physics\Vehicle">
+      <UniqueIdentifier>{5D45CDC8-B411-3B08-A5AA-F0EF0791CFEA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Renderer">
+      <UniqueIdentifier>{13D2D92F-5237-3E19-A014-D2E1BB256FDD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Skeleton">
+      <UniqueIdentifier>{7F832C3D-88AA-3CD9-ADB1-DCD314178F1F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="TriangleSplitter">
+      <UniqueIdentifier>{84FDE753-E5C1-3A33-995F-B75EAF4BC404}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

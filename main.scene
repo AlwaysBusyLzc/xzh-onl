@@ -1,0 +1,556 @@
+id: 2433032445
+name: main
+scene:
+  backgroundColor: [0.46, 0.54, 0.51, 1]
+  shadowQuality: low
+  meshLodEnabled: false
+  meshLodThreshold: 1
+  depthPrepassEnabled: false
+  lightState: on
+  globalIlluminationIntensity: 0.45
+  globalIlluminationColor: [0.36, 0.44, 0.42]
+  ambientLight2DIntensity: 1
+  ambientLight2DColor: [1, 1, 1]
+  shadow2DQuality: low
+  ssaoEnabled: false
+  ssaoRadius: 0.5
+  ssaoIntensity: 1
+  ssaoBias: 0.025
+  ssaoHalfResolution: false
+  ssrEnabled: false
+  ssrMaxDistance: 8
+  ssrThickness: 0.5
+  ssrMaxSteps: 48
+  ssrIntensity: 1
+  ssrBlur: 0
+  gravity2D: [0, -9.81]
+  gravity3D: [0, -9.81, 0]
+  fixedResolutionEnabled: false
+  fixedResolutionWidth: 640
+  fixedResolutionHeight: 360
+  fixedResolutionFilter: nearest
+  enableUIEvents: not_set
+sceneType: scene_3d
+mainCamera: 1004
+visibilityInherited: true
+maxValues:
+  maxSubmeshes: 2
+  maxTilemapTilesRect: 0
+  maxTilemapTiles: 0
+  maxExternalBuffers: 0
+  maxSpriteFrames: 0
+  maxBones: 0
+  maxShapes2D: 0
+  maxShapePoints2D: 0
+  maxShapes3D: 0
+  maxShapeVertices3D: 0
+  maxShapeIndices3D: 0
+shaderKeys:
+  - type: mesh
+    properties: 268566616
+  - type: mesh
+    properties: 268566618
+  - type: mesh
+    properties: 402784346
+  - type: sky
+  - type: depth
+    properties: 32
+  - type: blit
+  - type: water
+    properties: 27
+  - type: underwater
+entities:
+  - type: Entity
+    entity: 1002
+    name: Sky
+    components:
+      sky:
+        useDefaultTexture: false
+        texture:
+          textureType: CUBE
+          cubeMode: single
+          source: path
+          path: textures/sky_hero_coast.png
+          minFilter: linear
+          magFilter: linear
+          wrapU: repeat
+          wrapV: repeat
+          releaseDataAfterLoad: true
+        color: [1, 1, 1, 1]
+        rotation: 0
+        visible: true
+  - type: Entity
+    entity: 1006
+    name: CoastFog
+    components:
+      fog:
+        type: linear
+        color: [0.181, 0.258, 0.227]
+        density: 0.01
+        linearStart: 55
+        linearEnd: 280
+  - type: Entity
+    entity: 1001
+    name: Sun
+    components:
+      transform:
+        position: [0, 10, 0]
+        rotation: [1, 0, 0, 0]
+        scale: [1, 1, 1]
+        worldPosition: [0, 10, 0]
+        worldRotation: [1, 0, 0, 0]
+        worldScale: [1, 1, 1]
+        localMatrix: [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 10, 0, 1]]
+        modelMatrix: [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 10, 0, 1]]
+        normalMatrix: [[1, 0, 0, 0], [0, 1, 0, -10], [0, 0, 1, 0], [0, 0, 0, 1]]
+        visible: true
+        billboardRotation: [1, 0, 0, 0]
+        billboard: false
+        fakeBillboard: false
+        cylindricalBillboard: false
+      light:
+        type: directional
+        direction: [0.42, -0.52, 0.74]
+        worldDirection: [-0.2, -0.5, 0.3]
+        color: [0.85, 0.86, 0.8]
+        range: 100
+        intensity: 2.6
+        innerConeCos: 0.76604444
+        outerConeCos: 0.64278764
+        spotMask: ~
+        shadows: true
+        automaticShadowCamera: true
+        shadowBias: 0.002
+        mapResolution: 2048
+        shadowCameraNearFar: [0.3, 350]
+        numShadowCascades: 3
+        shadowCascadeBlend: false
+  - type: Entity
+    entity: 1003
+    name: Terrain
+    components:
+      transform:
+        position: [0, 0, 0]
+        rotation: [1, 0, 0, 0]
+        scale: [1, 1, 1]
+        worldPosition: [0, 0, 0]
+        worldRotation: [1, 0, 0, 0]
+        worldScale: [1, 1, 1]
+        localMatrix: [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]]
+        modelMatrix: [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]]
+        normalMatrix: [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]]
+        visible: true
+        billboardRotation: [1, 0, 0, 0]
+        billboard: false
+        fakeBillboard: false
+        cylindricalBillboard: false
+      mesh:
+        submeshes:
+          - material:
+              baseColorFactor: [1, 1, 1, 1]
+              metallicFactor: 0
+              roughnessFactor: 0.95
+              alphaCutoff: 0.5
+              foliageTransmission: 0
+              alphaMode: AUTO
+              emissiveFactor: [0, 0, 0]
+              baseColorTexture:
+                textureType: 2D
+                source: path
+                path: textures/beach_sand_wet.png
+                minFilter: linear
+                magFilter: linear
+                wrapU: repeat
+                wrapV: repeat
+                releaseDataAfterLoad: true
+              baseColorTexCoord: 0
+              metallicRoughnessTexCoord: 0
+              occlusionTexCoord: 0
+              emissiveTexCoord: 0
+              normalTexCoord: 0
+              name: ""
+            textureRect: [0, 0, 1, 1]
+            primitiveType: triangles
+            vertexCount: 6144
+            faceCulling: true
+            textureShadow: false
+            overrideFields: 134
+            hasTexCoord1: false
+            hasTexCoord2: false
+            hasNormalMap: false
+            hasTangent: false
+            hasVertexColor3: false
+            hasVertexColor4: false
+            hasTextureRect: false
+            hasSkinning: false
+            hasMorphTarget: false
+            hasMorphNormal: false
+            hasMorphTangent: false
+          - material:
+              baseColorFactor: [1, 1, 1, 1]
+              metallicFactor: 0
+              roughnessFactor: 0.95
+              alphaCutoff: 0.5
+              foliageTransmission: 0
+              alphaMode: AUTO
+              emissiveFactor: [0, 0, 0]
+              baseColorTexture:
+                textureType: 2D
+                source: path
+                path: textures/beach_sand_wet.png
+                minFilter: linear
+                magFilter: linear
+                wrapU: repeat
+                wrapV: repeat
+                releaseDataAfterLoad: true
+              baseColorTexCoord: 0
+              metallicRoughnessTexCoord: 0
+              occlusionTexCoord: 0
+              emissiveTexCoord: 0
+              normalTexCoord: 0
+              name: ""
+            textureRect: [0, 0, 1, 1]
+            primitiveType: triangles
+            vertexCount: 1536
+            faceCulling: true
+            textureShadow: false
+            overrideFields: 134
+            hasTexCoord1: false
+            hasTexCoord2: false
+            hasNormalMap: false
+            hasTangent: false
+            hasVertexColor3: false
+            hasVertexColor4: false
+            hasTextureRect: false
+            hasSkinning: false
+            hasMorphTarget: false
+            hasMorphNormal: false
+            hasMorphTangent: false
+        normAdjustJoint: 1
+        normAdjustWeight: 1
+        aabb:
+          min: [-100, 0, -100]
+          max: [100, 5, 100]
+        verticesAABB:
+          min: [0, 0, 0]
+          max: [0, 0, 0]
+        worldAABB:
+          min: [-100, 0, -100]
+          max: [100, 5, 100]
+        receiveLights: true
+        receiveIBL: false
+        castShadows: true
+        receiveShadows: true
+        lodEnabled: true
+        lodBias: 1
+        renderInReflectionProbes: true
+        shadowsBillboard: true
+        transparent: false
+        cullingMode: back
+        windingOrder: ccw
+      terrain:
+        heightMap:
+          textureType: 2D
+          source: path
+          path: terrain_maps/hero_coast_height.png
+          minFilter: linear
+          magFilter: linear
+          wrapU: repeat
+          wrapV: repeat
+          releaseDataAfterLoad: true
+        blendMaps:
+          - textureType: 2D
+            source: path
+            path: terrain_maps/hero_coast_blend_0.png
+            minFilter: linear
+            magFilter: linear
+            wrapU: repeat
+            wrapV: repeat
+            releaseDataAfterLoad: true
+          - textureType: 2D
+            source: path
+            path: terrain_maps/hero_coast_blend_1.png
+            minFilter: linear
+            magFilter: linear
+            wrapU: repeat
+            wrapV: repeat
+            releaseDataAfterLoad: true
+          - textureType: 2D
+            source: path
+            path: terrain_maps/hero_coast_blend_2.png
+            minFilter: linear
+            magFilter: linear
+            wrapU: repeat
+            wrapV: repeat
+            releaseDataAfterLoad: true
+        surfaceLayers:
+          - pbr: true
+            colorTexture:
+              textureType: 2D
+              source: path
+              path: textures/grass_hero_meadow.png
+              minFilter: linear
+              magFilter: linear
+              wrapU: repeat
+              wrapV: repeat
+              releaseDataAfterLoad: true
+            colorFactor: [1, 1, 1, 1]
+            normalStrength: 1
+            roughnessFactor: 0.94
+            metallicFactor: 0
+            occlusionStrength: 1
+            uvScale: [2, 2]
+            uvOffset: [0, 0]
+          - pbr: true
+            colorTexture:
+              textureType: 2D
+              source: path
+              path: textures/grass_hero_hill.png
+              minFilter: linear
+              magFilter: linear
+              wrapU: repeat
+              wrapV: repeat
+              releaseDataAfterLoad: true
+            colorFactor: [1, 1, 1, 1]
+            normalStrength: 1
+            roughnessFactor: 0.94
+            metallicFactor: 0
+            occlusionStrength: 1
+            uvScale: [1.6, 1.6]
+            uvOffset: [0, 0]
+          - pbr: true
+            colorTexture:
+              textureType: 2D
+              source: path
+              path: textures/beach_sand_dry.png
+              minFilter: linear
+              magFilter: linear
+              wrapU: repeat
+              wrapV: repeat
+              releaseDataAfterLoad: true
+            colorFactor: [1, 1, 1, 1]
+            normalStrength: 1
+            roughnessFactor: 0.94
+            metallicFactor: 0
+            occlusionStrength: 1
+            uvScale: [2.2, 2.2]
+            uvOffset: [0, 0]
+          - pbr: true
+            colorTexture:
+              textureType: 2D
+              source: path
+              path: textures/beach_sand_wet.png
+              minFilter: linear
+              magFilter: linear
+              wrapU: repeat
+              wrapV: repeat
+              releaseDataAfterLoad: true
+            colorFactor: [1, 1, 1, 1]
+            normalStrength: 1
+            roughnessFactor: 0.86
+            metallicFactor: 0
+            occlusionStrength: 1
+            uvScale: [2.2, 2.2]
+            uvOffset: [0, 0]
+          - pbr: true
+            colorTexture:
+              textureType: 2D
+              source: path
+              path: textures/grass3.png
+              minFilter: linear
+              magFilter: linear
+              wrapU: repeat
+              wrapV: repeat
+              releaseDataAfterLoad: true
+            colorFactor: [1, 1, 1, 1]
+            normalStrength: 1
+            roughnessFactor: 0.94
+            metallicFactor: 0
+            occlusionStrength: 1
+            uvScale: [1.8, 1.8]
+            uvOffset: [0, 0]
+          - pbr: true
+            colorTexture:
+              textureType: 2D
+              source: path
+              path: textures/coast_rock.png
+              minFilter: linear
+              magFilter: linear
+              wrapU: repeat
+              wrapV: repeat
+              releaseDataAfterLoad: true
+            colorFactor: [1, 1, 1, 1]
+            normalStrength: 1
+            roughnessFactor: 0.92
+            metallicFactor: 0
+            occlusionStrength: 1
+            uvScale: [1.4, 1.4]
+            uvOffset: [0, 0]
+          - pbr: true
+            colorTexture:
+              textureType: 2D
+              source: path
+              path: textures/mud4.png
+              minFilter: linear
+              magFilter: linear
+              wrapU: repeat
+              wrapV: repeat
+              releaseDataAfterLoad: true
+            colorFactor: [1, 1, 1, 1]
+            normalStrength: 1
+            roughnessFactor: 0.95
+            metallicFactor: 0
+            occlusionStrength: 1
+            uvScale: [1.6, 1.6]
+            uvOffset: [0, 0]
+          - pbr: true
+            colorTexture:
+              textureType: 2D
+              source: path
+              path: textures/mud2.png
+              minFilter: linear
+              magFilter: linear
+              wrapU: repeat
+              wrapV: repeat
+              releaseDataAfterLoad: true
+            colorFactor: [1, 1, 1, 1]
+            normalStrength: 1
+            roughnessFactor: 0.94
+            metallicFactor: 0
+            occlusionStrength: 1
+            uvScale: [1.8, 1.8]
+            uvOffset: [0, 0]
+          - pbr: true
+            colorTexture:
+              textureType: 2D
+              source: path
+              path: textures/road1.png
+              minFilter: linear
+              magFilter: linear
+              wrapU: repeat
+              wrapV: repeat
+              releaseDataAfterLoad: true
+            colorFactor: [1, 1, 1, 1]
+            normalStrength: 1
+            roughnessFactor: 0.94
+            metallicFactor: 0
+            occlusionStrength: 1
+            uvScale: [1.5, 1.5]
+            uvOffset: [0, 0]
+        autoSetRanges: true
+        offset: [0, 0]
+        terrainSize: 320
+        maxHeight: 32
+        resolution: 32
+        textureBaseTiles: 1
+        textureDetailTiles: 24
+        rootGridSize: 4
+        levels: 6
+        ranges:
+          - 6.25
+          - 12.5
+          - 25
+          - 50
+          - 100
+          - 4000
+  - type: Entity
+    entity: 1004
+    name: Camera
+    components:
+      transform:
+        position: [-16, 18, 48]
+        rotation: [0.9443997, -0.11679517, 0.3050328, 0.037723813]
+        scale: [1, 1, 1]
+        worldPosition: [-23.631168, 12.11764, 0]
+        worldRotation: [0.9443997, -0.11679517, 0.3050328, 0.037723813]
+        worldScale: [1, 1, 1]
+        localMatrix: [[0.8110638, 7.450581e-09, -0.58495766, 0], [-0.14250544, 0.9698716, -0.19758865, 0], [0.5673339, 0.24361664, 0.78662777, 0], [-23.631168, 12.11764, 0, 1]]
+        modelMatrix: [[0.8110638, 7.450581e-09, -0.58495766, 0], [-0.14250544, 0.9698716, -0.19758865, 0], [0.5673339, 0.24361664, 0.78662777, 0], [-23.631168, 12.11764, 0, 1]]
+        normalMatrix: [[0.81106377, -7.450581e-09, -0.5849577, 19.166386], [-0.14250542, 0.96987164, -0.19758864, -15.120125], [0.5673338, 0.24361666, 0.78662777, 10.454702], [0, 0, 0, 1]]
+        visible: true
+        billboardRotation: [1, 0, 0, 0]
+        billboard: false
+        fakeBillboard: false
+        cylindricalBillboard: false
+      camera:
+        type: camera_perspective
+        target: [16, 10, -12]
+        up: [0, 1, 0]
+        leftClip: 0
+        rightClip: 1233
+        bottomClip: 0
+        topClip: 736
+        yfov: 0.75
+        aspect: 1.6752717
+        nearClip: 0.2
+        farClip: 600
+        renderToTexture: false
+        transparentSort: true
+        depthTest: true
+        useTarget: true
+        autoResize: true
+        framebufferWidth: 512
+        framebufferHeight: 512
+        framebufferFilter: linear
+  - type: Entity
+    entity: 1005
+    name: Ocean
+    components:
+      transform:
+        position: [0, 8, 0]
+        rotation: [1, 0, 0, 0]
+        scale: [1, 1, 1]
+        worldPosition: [0, 0, 0]
+        worldRotation: [1, 0, 0, 0]
+        worldScale: [1, 1, 1]
+        localMatrix: [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]]
+        modelMatrix: [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]]
+        normalMatrix: [[1, 0, 0, 0], [0, 1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]]
+        visible: true
+        billboardRotation: [1, 0, 0, 0]
+        billboard: false
+        fakeBillboard: false
+        cylindricalBillboard: false
+      water:
+        size: [900, 900]
+        subdivisions: 256
+        shallowColor: [0.0259, 0.106, 0.0931]
+        deepColor: [0.0034, 0.0245, 0.0453]
+        depthFade: 5.5
+        waveHeight: 0.14
+        waveLength: 9.5
+        waveSpeed: 0.7
+        waveDirection: 0
+        waveSteepness: 0.35
+        normalTexture:
+          textureType: 2D
+          source: path
+          path: textures/ocean_normal.png
+          minFilter: linear
+          magFilter: linear
+          wrapU: repeat
+          wrapV: repeat
+          releaseDataAfterLoad: true
+        normalScale: 7
+        normalStrength: 0.3
+        rippleSpeed: 0.16
+        reflectivity: 0.72
+        specularIntensity: 0.42
+        roughness: 0.18
+        foamColor: [0.349, 0.442, 0.428]
+        shoreFoam: 0.26
+        crestFoam: 0.02
+        receiveShadows: true
+        depthEffects: true
+        planarReflection: false
+        reflectionDistortion: 0.04
+        refraction: true
+        refractionDistortion: 0.015
+        caustics: 0.1
+        causticsScale: 3.5
+        underwater: true
+        buoyancy: true
+        buoyancyDepth: 0
+        wakeArea: 64
+        wakeFade: 8
+shaderKeysHash: ""

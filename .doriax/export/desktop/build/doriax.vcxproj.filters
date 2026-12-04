@@ -1,0 +1,457 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\renders\sokol\SokolBuffer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\renders\sokol\SokolTexture.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\renders\sokol\SokolSystem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\renders\sokol\SokolCamera.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\renders\sokol\SokolObject.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\renders\sokol\SokolShader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\renders\sokol\SokolCmdQueue.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\renders\sokol\SokolFramebuffer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\Engine.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\Input.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\Log.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\Scene.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\System.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\Action.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\AlphaAction.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\Animation.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\ColorAction.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\Particles.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\PositionAction.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\RotationAction.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\ScaleAction.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\SpriteAnimation.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\TimedAction.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\keyframe\KeyframeTracks.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\keyframe\MorphTracks.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\keyframe\RotateTracks.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\keyframe\ScaleTracks.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\keyframe\TranslateTracks.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\buffer\Attribute.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\buffer\Buffer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\buffer\ExternalBuffer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\buffer\IndexBuffer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\buffer\InterleavedBuffer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\ecs\ComponentManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\io\Data.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\io\File.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\io\FileData.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\io\ResourcePack.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\manager\BundleManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\manager\SceneManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\io\UserSettings.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\math\AABB.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\math\Matrix3.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\math\Matrix4.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\math\OBB.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\math\Plane.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\math\Quaternion.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\math\Ray.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\math\Rect.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\math\Sphere.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\math\Vector2.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\math\Vector3.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\math\Vector4.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\Bone.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\Camera.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\EntityHandle.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\Light.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\Light2D.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\Lines.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\Mesh.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\MeshPolygon.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\Mirror.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\Model.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\Object.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\Occluder2D.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\Points.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\Shape.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\Sprite.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\Terrain.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\Tilemap.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\sound\Sound.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\environment\Fog.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\environment\ReflectionProbe.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\environment\SkyBox.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\environment\Water.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\environment\WaterExclusion.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\ui\Button.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\ui\Container.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\ui\Image.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\ui\Panel.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\ui\Polygon.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\ui\Scrollbar.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\ui\Progressbar.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\ui\Text.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\ui\TextEdit.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\ui\UILayout.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\pool\FontPool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\pool\ShaderPool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\pool\SoundPool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\pool\TextureDataPool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\pool\TexturePool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\pool\ModelPool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\pool\MeshLodPool.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\registry\EntityRegistry.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\render\BufferRender.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\render\CameraRender.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\render\FramebufferRender.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\render\ObjectRender.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\render\ShaderRender.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\render\SystemRender.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\render\TextureRender.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\script\LuaBinding.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\script\LuaFunctionBase.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\script\LuaScript.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\script\ScriptBase.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\script\ScriptProperty.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\script\binding\ActionClassesLua.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\script\binding\CoreClassesLua.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\script\binding\ECSClassesLua.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\script\binding\IOClassesLua.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\script\binding\MathClassesLua.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\script\binding\ObjectClassesLua.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\script\binding\ThreadClassesLua.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\script\binding\UtilClassesLua.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\service\AdMob.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\service\InAppPurchase.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\service\WebPortal.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\shader\ShaderData.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\shader\ShaderDataSerializer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\shader\ShaderParameters.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\shader\ShaderUniforms.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\subsystem\ActionSystem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\subsystem\AudioSystem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\subsystem\MeshSystem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\subsystem\PhysicsSystem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\subsystem\RenderSystem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\subsystem\UISystem.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\texture\Framebuffer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\texture\IBLEnvironment.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\texture\Texture.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\texture\TextureData.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\thread\ResourceProgress.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\thread\ThreadPoolManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\util\Angle.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\util\Base64.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\util\Color.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\util\STBText.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\util\StringUtils.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\util\UniqueToken.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\util\XMLUtils.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\physics\Body2D.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\physics\Contact2D.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\physics\Joint2D.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\physics\Manifold2D.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\physics\Body3D.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\physics\CollideShapeResult3D.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\physics\Contact3D.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\physics\Joint3D.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{CE1772CB-95B8-3372-A51E-D490DD847C4C}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

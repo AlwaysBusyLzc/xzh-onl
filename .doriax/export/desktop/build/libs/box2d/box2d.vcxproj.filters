@@ -1,0 +1,264 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\aabb.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\arena_allocator.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\bitset.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\body.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\broad_phase.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\constraint_graph.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\contact_solver.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\contact_solver_w4.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\contact_solver_w8.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\contact.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\core.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\distance_joint.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\distance.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\dynamic_tree.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\geometry.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\hull.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\id_pool.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\island.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\joint.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\manifold.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\math_functions.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\motor_joint.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\mover_joint.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\mover.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\parallel_for.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\physics_world.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\pogo_joint.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\prismatic_joint.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\recording.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\replay.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\revolute_joint.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\scheduler.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\sensor.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\shape.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\simd.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\snapshot.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\solver_set.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\solver.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\table.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\timer.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\types.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\weld_joint.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\wheel_joint.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\aabb.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\arena_allocator.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\bitset.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\body.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\broad_phase.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\constraint_graph.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\contact_solver.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\contact_solver_wide.inl">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\contact.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\container.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\core.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\dynamic_tree.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\id_pool.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\island.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\joint.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\parallel_for.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\physics_world.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\platform.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\recording_ops.inl">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\recording.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\replay.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\scheduler.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\sensor.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\shape.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\simd.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\snapshot.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\solver_set.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\solver.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\table.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\include\box2d\base.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\include\box2d\box2d.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\include\box2d\collision.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\include\box2d\config.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\include\box2d\constants.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\include\box2d\id.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\include\box2d\math_functions.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\include\box2d\math_types.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\include\box2d\types.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Natvis Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\src\box2d.natvis" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{04361FF0-489E-39B9-BFFC-83D8B97B26AD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{CE1772CB-95B8-3372-A51E-D490DD847C4C}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

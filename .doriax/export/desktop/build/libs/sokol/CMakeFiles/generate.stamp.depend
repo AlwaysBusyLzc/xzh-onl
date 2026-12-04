@@ -1,0 +1,8 @@
+# CMake generation dependency list for this directory.
+D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CheckCSourceCompiles.cmake
+D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CheckIncludeFile.cmake
+D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CheckLibraryExists.cmake
+D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/FindPackageHandleStandardArgs.cmake
+D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/FindPackageMessage.cmake
+D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/FindThreads.cmake
+D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/sokol/CMakeLists.txt

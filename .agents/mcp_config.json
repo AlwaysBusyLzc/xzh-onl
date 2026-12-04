@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "doriax": {
+      "serverUrl": "http://127.0.0.1:3674/mcp",
+      "headers": {
+        "Authorization": "Bearer f0d199de4e124a7a822870134aecec19c8f038809d980f88c915821150eacdc7"
+      }
+    }
+  }
+}

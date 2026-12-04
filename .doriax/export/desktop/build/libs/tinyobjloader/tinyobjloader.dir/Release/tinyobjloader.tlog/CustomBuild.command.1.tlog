@@ -1,0 +1,10 @@
+^D:\WORKSPACE\TEST\DORIAX_TEST\TEST1\.DORIAX\EXPORT\DESKTOP\LIBS\TINYOBJLOADER\CMAKELISTS.TXT
+setlocal
+D:\Users\Administrator\Downloads\cmake-4.5.1-windows-x86_64\bin\cmake.exe -SD:/workspace/test/doriax_test/test1/.doriax/export/desktop -BD:/workspace/test/doriax_test/test1/.doriax/export/desktop/build --check-stamp-file D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/libs/tinyobjloader/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

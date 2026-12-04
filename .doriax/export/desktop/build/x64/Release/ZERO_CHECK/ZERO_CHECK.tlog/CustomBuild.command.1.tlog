@@ -1,0 +1,10 @@
+^D:\WORKSPACE\TEST\DORIAX_TEST\TEST1\.DORIAX\EXPORT\DESKTOP\BUILD\CMAKEFILES\CBA238432E1DCB58AB7B7331ABC51608\GENERATE.STAMP.RULE
+setlocal
+D:\Users\Administrator\Downloads\cmake-4.5.1-windows-x86_64\bin\cmake.exe -SD:/workspace/test/doriax_test/test1/.doriax/export/desktop -BD:/workspace/test/doriax_test/test1/.doriax/export/desktop/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/test1.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

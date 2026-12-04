@@ -1,0 +1,325 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{9103D74C-4FED-36C8-BE49-4E67FB815C84}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.26100.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>harfbuzz</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\workspace\test\doriax_test\test1\.doriax\export\desktop\build\libs\harfbuzz\Debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">harfbuzz.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">harfbuzz</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\workspace\test\doriax_test\test1\.doriax\export\desktop\build\libs\harfbuzz\Release\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">harfbuzz.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">harfbuzz</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\workspace\test\doriax_test\test1\.doriax\export\desktop\build\libs\harfbuzz\MinSizeRel\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">harfbuzz.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">harfbuzz</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.lib</TargetExt>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\workspace\test\doriax_test\test1\.doriax\export\desktop\build\libs\harfbuzz\RelWithDebInfo\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">harfbuzz.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">harfbuzz</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.lib</TargetExt>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\workspace\test\doriax_test\test1\.doriax\export\desktop\platform\win;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\project;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\project\scripts;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\shaders;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\keyframe;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\buffer;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\component;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\ecs;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\io;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\manager;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\math;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\sound;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\ui;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\environment;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\physics;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\pool;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\registry;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\render;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\script;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\service;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\shader;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\subsystem;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\texture;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\util;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\renders;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/luabridge3" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/json" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/sokol" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/lua" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/stb" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/nanosvg" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/soloud/include" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/tinyobjloader" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/tinygltf" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/tinyxml2" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/box2d/include" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/joltphysics" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/harfbuzz" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/sheenbidi/Headers" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/meshoptimizer" /bigobj /w</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;HB_NO_MT;HB_NO_AAT;HB_NO_COLOR;HB_NO_DRAW;HB_NO_STYLE;HB_NO_META;HB_NO_BUFFER_SERIALIZE;HB_NO_BUFFER_VERIFY;DORIAX_VSYNC_ENABLED=1;DEFAULT_WINDOW_WIDTH=1280;DEFAULT_WINDOW_HEIGHT=720;DORIAX_WINDOW_MODE=0;DORIAX_WINDOW_RESIZABLE=1;DORIAX_WINDOW_TITLE="test1";DORIAX_STORAGE_ID="test1";DORIAX_APP_ID="test1";MAX_SUBMESHES=4;MAX_TILEMAP_TILESRECT=64;MAX_TILEMAP_TILES=512;MAX_SPRITE_FRAMES=32;MAX_EXTERNAL_BUFFERS=20;MAX_BONES=96;MAX_SHAPES_2D=4;MAX_SHAPE_POINTS_2D=8;MAX_SHAPES_3D=4;MAX_SHAPE_VERTICES_3D=64;MAX_SHAPE_INDICES_3D=192;DORIAX_WIN;SOKOL_D3D11;WITH_MINIAUDIO;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;HB_NO_MT;HB_NO_AAT;HB_NO_COLOR;HB_NO_DRAW;HB_NO_STYLE;HB_NO_META;HB_NO_BUFFER_SERIALIZE;HB_NO_BUFFER_VERIFY;DORIAX_VSYNC_ENABLED=1;DEFAULT_WINDOW_WIDTH=1280;DEFAULT_WINDOW_HEIGHT=720;DORIAX_WINDOW_MODE=0;DORIAX_WINDOW_RESIZABLE=1;DORIAX_WINDOW_TITLE=\"test1\";DORIAX_STORAGE_ID=\"test1\";DORIAX_APP_ID=\"test1\";MAX_SUBMESHES=4;MAX_TILEMAP_TILESRECT=64;MAX_TILEMAP_TILES=512;MAX_SPRITE_FRAMES=32;MAX_EXTERNAL_BUFFERS=20;MAX_BONES=96;MAX_SHAPES_2D=4;MAX_SHAPE_POINTS_2D=8;MAX_SHAPES_3D=4;MAX_SHAPE_VERTICES_3D=64;MAX_SHAPE_INDICES_3D=192;DORIAX_WIN;SOKOL_D3D11;WITH_MINIAUDIO;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\workspace\test\doriax_test\test1\.doriax\export\desktop\platform\win;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\project;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\project\scripts;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\shaders;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\keyframe;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\buffer;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\component;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\ecs;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\io;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\manager;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\math;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\sound;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\ui;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\environment;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\physics;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\pool;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\registry;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\render;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\script;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\service;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\shader;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\subsystem;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\texture;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\util;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\renders;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\luabridge3;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\json;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\sokol;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\lua;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\stb;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\nanosvg;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\soloud\include;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\tinyobjloader;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\tinygltf;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\tinyxml2;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\include;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\harfbuzz;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\sheenbidi\Headers;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\meshoptimizer;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\workspace\test\doriax_test\test1\.doriax\export\desktop\platform\win;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\project;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\project\scripts;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\shaders;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\keyframe;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\buffer;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\component;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\ecs;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\io;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\manager;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\math;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\sound;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\ui;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\environment;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\physics;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\pool;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\registry;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\render;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\script;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\service;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\shader;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\subsystem;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\texture;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\util;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\renders;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\luabridge3;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\json;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\sokol;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\lua;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\stb;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\nanosvg;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\soloud\include;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\tinyobjloader;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\tinygltf;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\tinyxml2;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\include;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\harfbuzz;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\sheenbidi\Headers;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\meshoptimizer;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\workspace\test\doriax_test\test1\.doriax\export\desktop\platform\win;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\project;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\project\scripts;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\shaders;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\keyframe;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\buffer;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\component;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\ecs;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\io;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\manager;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\math;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\sound;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\ui;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\environment;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\physics;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\pool;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\registry;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\render;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\script;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\service;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\shader;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\subsystem;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\texture;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\util;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\renders;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/luabridge3" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/json" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/sokol" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/lua" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/stb" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/nanosvg" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/soloud/include" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/tinyobjloader" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/tinygltf" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/tinyxml2" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/box2d/include" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/joltphysics" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/harfbuzz" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/sheenbidi/Headers" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/meshoptimizer" /bigobj /w</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;HB_NO_MT;HB_NO_AAT;HB_NO_COLOR;HB_NO_DRAW;HB_NO_STYLE;HB_NO_META;HB_NO_BUFFER_SERIALIZE;HB_NO_BUFFER_VERIFY;DORIAX_VSYNC_ENABLED=1;DEFAULT_WINDOW_WIDTH=1280;DEFAULT_WINDOW_HEIGHT=720;DORIAX_WINDOW_MODE=0;DORIAX_WINDOW_RESIZABLE=1;DORIAX_WINDOW_TITLE="test1";DORIAX_STORAGE_ID="test1";DORIAX_APP_ID="test1";MAX_SUBMESHES=4;MAX_TILEMAP_TILESRECT=64;MAX_TILEMAP_TILES=512;MAX_SPRITE_FRAMES=32;MAX_EXTERNAL_BUFFERS=20;MAX_BONES=96;MAX_SHAPES_2D=4;MAX_SHAPE_POINTS_2D=8;MAX_SHAPES_3D=4;MAX_SHAPE_VERTICES_3D=64;MAX_SHAPE_INDICES_3D=192;DORIAX_WIN;SOKOL_D3D11;WITH_MINIAUDIO;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;HB_NO_MT;HB_NO_AAT;HB_NO_COLOR;HB_NO_DRAW;HB_NO_STYLE;HB_NO_META;HB_NO_BUFFER_SERIALIZE;HB_NO_BUFFER_VERIFY;DORIAX_VSYNC_ENABLED=1;DEFAULT_WINDOW_WIDTH=1280;DEFAULT_WINDOW_HEIGHT=720;DORIAX_WINDOW_MODE=0;DORIAX_WINDOW_RESIZABLE=1;DORIAX_WINDOW_TITLE=\"test1\";DORIAX_STORAGE_ID=\"test1\";DORIAX_APP_ID=\"test1\";MAX_SUBMESHES=4;MAX_TILEMAP_TILESRECT=64;MAX_TILEMAP_TILES=512;MAX_SPRITE_FRAMES=32;MAX_EXTERNAL_BUFFERS=20;MAX_BONES=96;MAX_SHAPES_2D=4;MAX_SHAPE_POINTS_2D=8;MAX_SHAPES_3D=4;MAX_SHAPE_VERTICES_3D=64;MAX_SHAPE_INDICES_3D=192;DORIAX_WIN;SOKOL_D3D11;WITH_MINIAUDIO;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\workspace\test\doriax_test\test1\.doriax\export\desktop\platform\win;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\project;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\project\scripts;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\shaders;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\keyframe;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\buffer;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\component;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\ecs;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\io;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\manager;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\math;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\sound;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\ui;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\environment;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\physics;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\pool;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\registry;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\render;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\script;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\service;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\shader;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\subsystem;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\texture;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\util;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\renders;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\luabridge3;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\json;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\sokol;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\lua;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\stb;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\nanosvg;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\soloud\include;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\tinyobjloader;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\tinygltf;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\tinyxml2;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\include;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\harfbuzz;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\sheenbidi\Headers;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\meshoptimizer;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\workspace\test\doriax_test\test1\.doriax\export\desktop\platform\win;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\project;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\project\scripts;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\shaders;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\keyframe;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\buffer;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\component;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\ecs;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\io;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\manager;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\math;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\sound;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\ui;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\environment;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\physics;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\pool;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\registry;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\render;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\script;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\service;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\shader;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\subsystem;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\texture;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\util;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\renders;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\luabridge3;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\json;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\sokol;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\lua;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\stb;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\nanosvg;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\soloud\include;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\tinyobjloader;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\tinygltf;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\tinyxml2;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\include;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\harfbuzz;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\sheenbidi\Headers;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\meshoptimizer;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\workspace\test\doriax_test\test1\.doriax\export\desktop\platform\win;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\project;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\project\scripts;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\shaders;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\keyframe;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\buffer;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\component;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\ecs;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\io;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\manager;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\math;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\sound;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\ui;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\environment;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\physics;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\pool;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\registry;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\render;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\script;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\service;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\shader;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\subsystem;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\texture;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\util;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\renders;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/luabridge3" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/json" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/sokol" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/lua" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/stb" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/nanosvg" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/soloud/include" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/tinyobjloader" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/tinygltf" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/tinyxml2" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/box2d/include" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/joltphysics" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/harfbuzz" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/sheenbidi/Headers" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/meshoptimizer" /bigobj /w</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;HB_NO_MT;HB_NO_AAT;HB_NO_COLOR;HB_NO_DRAW;HB_NO_STYLE;HB_NO_META;HB_NO_BUFFER_SERIALIZE;HB_NO_BUFFER_VERIFY;DORIAX_VSYNC_ENABLED=1;DEFAULT_WINDOW_WIDTH=1280;DEFAULT_WINDOW_HEIGHT=720;DORIAX_WINDOW_MODE=0;DORIAX_WINDOW_RESIZABLE=1;DORIAX_WINDOW_TITLE="test1";DORIAX_STORAGE_ID="test1";DORIAX_APP_ID="test1";MAX_SUBMESHES=4;MAX_TILEMAP_TILESRECT=64;MAX_TILEMAP_TILES=512;MAX_SPRITE_FRAMES=32;MAX_EXTERNAL_BUFFERS=20;MAX_BONES=96;MAX_SHAPES_2D=4;MAX_SHAPE_POINTS_2D=8;MAX_SHAPES_3D=4;MAX_SHAPE_VERTICES_3D=64;MAX_SHAPE_INDICES_3D=192;DORIAX_WIN;SOKOL_D3D11;WITH_MINIAUDIO;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;HB_NO_MT;HB_NO_AAT;HB_NO_COLOR;HB_NO_DRAW;HB_NO_STYLE;HB_NO_META;HB_NO_BUFFER_SERIALIZE;HB_NO_BUFFER_VERIFY;DORIAX_VSYNC_ENABLED=1;DEFAULT_WINDOW_WIDTH=1280;DEFAULT_WINDOW_HEIGHT=720;DORIAX_WINDOW_MODE=0;DORIAX_WINDOW_RESIZABLE=1;DORIAX_WINDOW_TITLE=\"test1\";DORIAX_STORAGE_ID=\"test1\";DORIAX_APP_ID=\"test1\";MAX_SUBMESHES=4;MAX_TILEMAP_TILESRECT=64;MAX_TILEMAP_TILES=512;MAX_SPRITE_FRAMES=32;MAX_EXTERNAL_BUFFERS=20;MAX_BONES=96;MAX_SHAPES_2D=4;MAX_SHAPE_POINTS_2D=8;MAX_SHAPES_3D=4;MAX_SHAPE_VERTICES_3D=64;MAX_SHAPE_INDICES_3D=192;DORIAX_WIN;SOKOL_D3D11;WITH_MINIAUDIO;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\workspace\test\doriax_test\test1\.doriax\export\desktop\platform\win;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\project;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\project\scripts;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\shaders;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\keyframe;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\buffer;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\component;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\ecs;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\io;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\manager;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\math;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\sound;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\ui;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\environment;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\physics;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\pool;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\registry;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\render;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\script;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\service;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\shader;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\subsystem;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\texture;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\util;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\renders;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\luabridge3;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\json;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\sokol;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\lua;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\stb;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\nanosvg;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\soloud\include;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\tinyobjloader;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\tinygltf;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\tinyxml2;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\include;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\harfbuzz;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\sheenbidi\Headers;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\meshoptimizer;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\workspace\test\doriax_test\test1\.doriax\export\desktop\platform\win;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\project;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\project\scripts;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\shaders;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\keyframe;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\buffer;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\component;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\ecs;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\io;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\manager;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\math;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\sound;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\ui;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\environment;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\physics;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\pool;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\registry;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\render;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\script;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\service;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\shader;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\subsystem;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\texture;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\util;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\renders;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\luabridge3;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\json;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\sokol;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\lua;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\stb;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\nanosvg;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\soloud\include;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\tinyobjloader;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\tinygltf;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\tinyxml2;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\include;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\harfbuzz;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\sheenbidi\Headers;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\meshoptimizer;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>D:\workspace\test\doriax_test\test1\.doriax\export\desktop\platform\win;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\project;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\project\scripts;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\shaders;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\keyframe;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\buffer;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\component;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\ecs;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\io;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\manager;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\math;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\sound;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\ui;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\environment;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\physics;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\pool;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\registry;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\render;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\script;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\service;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\shader;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\subsystem;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\texture;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\util;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\renders;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/luabridge3" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/json" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/sokol" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/lua" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/stb" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/nanosvg" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/soloud/include" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/tinyobjloader" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/tinygltf" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/tinyxml2" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/box2d/include" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/joltphysics" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/harfbuzz" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/sheenbidi/Headers" /external:I "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/meshoptimizer" /bigobj /w</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <MinimalRebuild></MinimalRebuild>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <UseFullPaths>false</UseFullPaths>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;HB_NO_MT;HB_NO_AAT;HB_NO_COLOR;HB_NO_DRAW;HB_NO_STYLE;HB_NO_META;HB_NO_BUFFER_SERIALIZE;HB_NO_BUFFER_VERIFY;DORIAX_VSYNC_ENABLED=1;DEFAULT_WINDOW_WIDTH=1280;DEFAULT_WINDOW_HEIGHT=720;DORIAX_WINDOW_MODE=0;DORIAX_WINDOW_RESIZABLE=1;DORIAX_WINDOW_TITLE="test1";DORIAX_STORAGE_ID="test1";DORIAX_APP_ID="test1";MAX_SUBMESHES=4;MAX_TILEMAP_TILESRECT=64;MAX_TILEMAP_TILES=512;MAX_SPRITE_FRAMES=32;MAX_EXTERNAL_BUFFERS=20;MAX_BONES=96;MAX_SHAPES_2D=4;MAX_SHAPE_POINTS_2D=8;MAX_SHAPES_3D=4;MAX_SHAPE_VERTICES_3D=64;MAX_SHAPE_INDICES_3D=192;DORIAX_WIN;SOKOL_D3D11;WITH_MINIAUDIO;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;HB_NO_MT;HB_NO_AAT;HB_NO_COLOR;HB_NO_DRAW;HB_NO_STYLE;HB_NO_META;HB_NO_BUFFER_SERIALIZE;HB_NO_BUFFER_VERIFY;DORIAX_VSYNC_ENABLED=1;DEFAULT_WINDOW_WIDTH=1280;DEFAULT_WINDOW_HEIGHT=720;DORIAX_WINDOW_MODE=0;DORIAX_WINDOW_RESIZABLE=1;DORIAX_WINDOW_TITLE=\"test1\";DORIAX_STORAGE_ID=\"test1\";DORIAX_APP_ID=\"test1\";MAX_SUBMESHES=4;MAX_TILEMAP_TILESRECT=64;MAX_TILEMAP_TILES=512;MAX_SPRITE_FRAMES=32;MAX_EXTERNAL_BUFFERS=20;MAX_BONES=96;MAX_SHAPES_2D=4;MAX_SHAPE_POINTS_2D=8;MAX_SHAPES_3D=4;MAX_SHAPE_VERTICES_3D=64;MAX_SHAPE_INDICES_3D=192;DORIAX_WIN;SOKOL_D3D11;WITH_MINIAUDIO;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>D:\workspace\test\doriax_test\test1\.doriax\export\desktop\platform\win;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\project;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\project\scripts;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\shaders;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\keyframe;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\buffer;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\component;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\ecs;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\io;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\manager;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\math;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\sound;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\ui;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\environment;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\physics;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\pool;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\registry;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\render;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\script;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\service;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\shader;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\subsystem;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\texture;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\util;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\renders;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\luabridge3;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\json;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\sokol;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\lua;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\stb;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\nanosvg;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\soloud\include;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\tinyobjloader;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\tinygltf;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\tinyxml2;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\include;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\harfbuzz;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\sheenbidi\Headers;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\meshoptimizer;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>D:\workspace\test\doriax_test\test1\.doriax\export\desktop\platform\win;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\project;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\project\scripts;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\shaders;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\action\keyframe;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\buffer;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\component;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\ecs;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\io;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\manager;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\math;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\sound;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\ui;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\environment;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\object\physics;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\pool;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\registry;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\render;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\script;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\service;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\shader;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\subsystem;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\texture;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\core\util;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\renders;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\luabridge3;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\json;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\sokol;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\lua;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\stb;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\nanosvg;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\soloud\include;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\tinyobjloader;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\tinygltf;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\tinyxml2;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\box2d\include;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\joltphysics;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\harfbuzz;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\sheenbidi\Headers;D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\meshoptimizer;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Lib>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\harfbuzz\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/harfbuzz/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+D:\Users\Administrator\Downloads\cmake-4.5.1-windows-x86_64\bin\cmake.exe -SD:/workspace/test/doriax_test/test1/.doriax/export/desktop -BD:/workspace/test/doriax_test/test1/.doriax/export/desktop/build --check-stamp-file D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/libs/harfbuzz/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">D:\workspace\test\doriax_test\test1\.doriax\export\desktop\build\libs\harfbuzz\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/harfbuzz/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+D:\Users\Administrator\Downloads\cmake-4.5.1-windows-x86_64\bin\cmake.exe -SD:/workspace/test/doriax_test/test1/.doriax/export/desktop -BD:/workspace/test/doriax_test/test1/.doriax/export/desktop/build --check-stamp-file D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/libs/harfbuzz/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">D:\workspace\test\doriax_test\test1\.doriax\export\desktop\build\libs\harfbuzz\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/harfbuzz/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+D:\Users\Administrator\Downloads\cmake-4.5.1-windows-x86_64\bin\cmake.exe -SD:/workspace/test/doriax_test/test1/.doriax/export/desktop -BD:/workspace/test/doriax_test/test1/.doriax/export/desktop/build --check-stamp-file D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/libs/harfbuzz/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">D:\workspace\test\doriax_test\test1\.doriax\export\desktop\build\libs\harfbuzz\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule D:/workspace/test/doriax_test/test1/.doriax/export/desktop/libs/harfbuzz/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+D:\Users\Administrator\Downloads\cmake-4.5.1-windows-x86_64\bin\cmake.exe -SD:/workspace/test/doriax_test/test1/.doriax/export/desktop -BD:/workspace/test/doriax_test/test1/.doriax/export/desktop/build --check-stamp-file D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/libs/harfbuzz/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">D:\workspace\test\doriax_test\test1\.doriax\export\desktop\build\libs\harfbuzz\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\libs\harfbuzz\harfbuzz.cc" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="D:\workspace\test\doriax_test\test1\.doriax\export\desktop\build\ZERO_CHECK.vcxproj">
+      <Project>{5FA2E602-8EF8-3943-B353-7B5F5FC743EA}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

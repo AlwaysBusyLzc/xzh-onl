@@ -1,0 +1,1979 @@
+
+---
+events:
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineSystem.cmake:220 (message)"
+      - "CMakeLists.txt:30 (project)"
+    message: |
+      The system is: Windows - 10.0.19045 - AMD64
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:30 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCCompilerId.c.in"
+    candidate_directories:
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/"
+    found: "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeCCompilerId.c.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "D:\\Program Files\\cursor\\resources\\app\\bin"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "D:\\Program Files\\nodejs\\"
+        - "D:\\Program Files\\TortoiseGit\\bin"
+        - "D:\\Program Files\\Sunshine"
+        - "D:\\Program Files\\Sunshine\\tools"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\HaxeToolkit\\haxe"
+        - "C:\\HaxeToolkit\\neko"
+        - "D:\\Users\\Administrator\\Downloads\\hashlink-1.15.0-win"
+        - "D:\\Program Files\\doxygen\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\Administrator\\.cargo\\bin"
+        - "C:\\Users\\Administrator\\.local\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Administrator\\AppData\\Local\\JetBrains\\Toolbox\\scripts"
+        - "C:\\Users\\Administrator\\.dotnet\\tools"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Python\\bin"
+        - "D:\\Program Files\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Administrator\\AppData\\Local\\GitHubDesktop\\bin"
+        - "D:\\Program Files\\Microsoft VS Code\\bin"
+        - "D:\\Program Files\\Antigravity\\bin"
+        - "D:\\Program Files\\CodeBuddy CN\\bin"
+        - "D:\\Program Files\\roblox_dev"
+        - "C:\\Users\\Administrator\\.pesde\\bin"
+        - "C:\\Users\\Administrator\\.aftman\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Antigravity IDE\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\mongosh\\"
+        - "D:\\workspace\\flutter_projects\\sdks\\flutter\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\UGit\\app-5.55.1\\resources\\app\\git\\cmd"
+        - "C:\\Users\\Administrator\\AppData\\Local\\UGit\\bin"
+        - "D:\\Users\\Administrator\\Downloads\\cmake-4.5.1-windows-x86_64\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:122 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:30 (project)"
+    message: |
+      Compiling the C compiler identification source file "CMakeCCompilerId.c" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      閫傜敤浜?.NET Framework MSBuild 鐗堟湰 17.14.40+3e7442088
+      鐢熸垚鍚姩鏃堕棿涓?2026/12/3 16:12:37銆?
+      
+      鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\4.5.1\\CompilerIdC\\CompilerIdC.vcxproj鈥?榛樿鐩爣)銆?
+      PrepareForBuild:
+        姝ｅ湪鍒涘缓鐩綍鈥淒ebug\\鈥濄€?
+        宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+        姝ｅ湪鍒涘缓鐩綍鈥淒ebug\\CompilerIdC.tlog\\鈥濄€?
+      InitializeBuildStatus:
+        姝ｅ湪鍒涘缓鈥淒ebug\\CompilerIdC.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+        姝ｅ湪瀵光€淒ebug\\CompilerIdC.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TC /FC /errorReport:queue CMakeCCompilerId.c
+        CMakeCCompilerId.c
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdC.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdC.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdC.lib" /MACHINE:X64 Debug\\CMakeCCompilerId.obj
+        CompilerIdC.vcxproj -> D:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\4.5.1\\CompilerIdC\\CompilerIdC.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_C_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_C_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        姝ｅ湪鍒犻櫎鏂囦欢鈥淒ebug\\CompilerIdC.tlog\\unsuccessfulbuild鈥濄€?
+        姝ｅ湪瀵光€淒ebug\\CompilerIdC.tlog\\CompilerIdC.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+      宸插畬鎴愮敓鎴愰」鐩€淒:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\4.5.1\\CompilerIdC\\CompilerIdC.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+      
+      宸叉垚鍔熺敓鎴愩€?
+          0 涓鍛?
+          0 涓敊璇?
+      
+      宸茬敤鏃堕棿 00:00:01.30
+      
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.exe"
+      
+      Compilation of the C compiler identification source "CMakeCCompilerId.c" produced "CompilerIdC.vcxproj"
+      
+      The C compiler identification is MSVC, found in:
+        D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/4.5.1/CompilerIdC/CompilerIdC.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:64 (__resolve_tool_path)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:104 (__resolve_linker_path)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:30 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "D:/Program Files/cursor/resources/app/bin/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "D:/Program Files/nodejs/"
+      - "D:/Program Files/TortoiseGit/bin/"
+      - "D:/Program Files/Sunshine/"
+      - "D:/Program Files/Sunshine/tools/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/HaxeToolkit/haxe/"
+      - "C:/HaxeToolkit/neko/"
+      - "D:/Users/Administrator/Downloads/hashlink-1.15.0-win/"
+      - "D:/Program Files/doxygen/bin/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/Administrator/.cargo/bin/"
+      - "C:/Users/Administrator/.local/bin/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/Scripts/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Administrator/AppData/Local/JetBrains/Toolbox/scripts/"
+      - "C:/Users/Administrator/.dotnet/tools/"
+      - "C:/Users/Administrator/AppData/Local/Python/bin/"
+      - "C:/Users/Administrator/AppData/Roaming/npm/"
+      - "C:/Users/Administrator/AppData/Local/GitHubDesktop/bin/"
+      - "D:/Program Files/Microsoft VS Code/bin/"
+      - "D:/Program Files/Antigravity/bin/"
+      - "D:/Program Files/CodeBuddy CN/bin/"
+      - "D:/Program Files/roblox_dev/"
+      - "C:/Users/Administrator/.pesde/bin/"
+      - "C:/Users/Administrator/.aftman/bin/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Antigravity IDE/bin/"
+      - "C:/Users/Administrator/AppData/Local/Programs/mongosh/"
+      - "D:/workspace/flutter_projects/sdks/flutter/bin/"
+      - "C:/Users/Administrator/AppData/Local/UGit/app-5.55.1/resources/app/git/cmd/"
+      - "C:/Users/Administrator/AppData/Local/UGit/bin/"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "D:\\Program Files\\cursor\\resources\\app\\bin"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "D:\\Program Files\\nodejs\\"
+        - "D:\\Program Files\\TortoiseGit\\bin"
+        - "D:\\Program Files\\Sunshine"
+        - "D:\\Program Files\\Sunshine\\tools"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\HaxeToolkit\\haxe"
+        - "C:\\HaxeToolkit\\neko"
+        - "D:\\Users\\Administrator\\Downloads\\hashlink-1.15.0-win"
+        - "D:\\Program Files\\doxygen\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\Administrator\\.cargo\\bin"
+        - "C:\\Users\\Administrator\\.local\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Administrator\\AppData\\Local\\JetBrains\\Toolbox\\scripts"
+        - "C:\\Users\\Administrator\\.dotnet\\tools"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Python\\bin"
+        - "D:\\Program Files\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Administrator\\AppData\\Local\\GitHubDesktop\\bin"
+        - "D:\\Program Files\\Microsoft VS Code\\bin"
+        - "D:\\Program Files\\Antigravity\\bin"
+        - "D:\\Program Files\\CodeBuddy CN\\bin"
+        - "D:\\Program Files\\roblox_dev"
+        - "C:\\Users\\Administrator\\.pesde\\bin"
+        - "C:\\Users\\Administrator\\.aftman\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Antigravity IDE\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\mongosh\\"
+        - "D:\\workspace\\flutter_projects\\sdks\\flutter\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\UGit\\app-5.55.1\\resources\\app\\git\\cmd"
+        - "C:\\Users\\Administrator\\AppData\\Local\\UGit\\bin"
+        - "D:\\Users\\Administrator\\Downloads\\cmake-4.5.1-windows-x86_64\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:64 (__resolve_tool_path)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:105 (__resolve_linker_path)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:30 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "D:/Program Files/cursor/resources/app/bin/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "D:/Program Files/nodejs/"
+      - "D:/Program Files/TortoiseGit/bin/"
+      - "D:/Program Files/Sunshine/"
+      - "D:/Program Files/Sunshine/tools/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/HaxeToolkit/haxe/"
+      - "C:/HaxeToolkit/neko/"
+      - "D:/Users/Administrator/Downloads/hashlink-1.15.0-win/"
+      - "D:/Program Files/doxygen/bin/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/Administrator/.cargo/bin/"
+      - "C:/Users/Administrator/.local/bin/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/Scripts/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Administrator/AppData/Local/JetBrains/Toolbox/scripts/"
+      - "C:/Users/Administrator/.dotnet/tools/"
+      - "C:/Users/Administrator/AppData/Local/Python/bin/"
+      - "C:/Users/Administrator/AppData/Roaming/npm/"
+      - "C:/Users/Administrator/AppData/Local/GitHubDesktop/bin/"
+      - "D:/Program Files/Microsoft VS Code/bin/"
+      - "D:/Program Files/Antigravity/bin/"
+      - "D:/Program Files/CodeBuddy CN/bin/"
+      - "D:/Program Files/roblox_dev/"
+      - "C:/Users/Administrator/.pesde/bin/"
+      - "C:/Users/Administrator/.aftman/bin/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Antigravity IDE/bin/"
+      - "C:/Users/Administrator/AppData/Local/Programs/mongosh/"
+      - "D:/workspace/flutter_projects/sdks/flutter/bin/"
+      - "C:/Users/Administrator/AppData/Local/UGit/app-5.55.1/resources/app/git/cmd/"
+      - "C:/Users/Administrator/AppData/Local/UGit/bin/"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "D:/Program Files/cursor/resources/app/bin/lld-link.com"
+      - "D:/Program Files/cursor/resources/app/bin/lld-link.exe"
+      - "D:/Program Files/cursor/resources/app/bin/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "D:/Program Files/nodejs/lld-link.com"
+      - "D:/Program Files/nodejs/lld-link.exe"
+      - "D:/Program Files/nodejs/lld-link"
+      - "D:/Program Files/TortoiseGit/bin/lld-link.com"
+      - "D:/Program Files/TortoiseGit/bin/lld-link.exe"
+      - "D:/Program Files/TortoiseGit/bin/lld-link"
+      - "D:/Program Files/Sunshine/lld-link.com"
+      - "D:/Program Files/Sunshine/lld-link.exe"
+      - "D:/Program Files/Sunshine/lld-link"
+      - "D:/Program Files/Sunshine/tools/lld-link.com"
+      - "D:/Program Files/Sunshine/tools/lld-link.exe"
+      - "D:/Program Files/Sunshine/tools/lld-link"
+      - "C:/Program Files/Docker/Docker/resources/bin/lld-link.com"
+      - "C:/Program Files/Docker/Docker/resources/bin/lld-link.exe"
+      - "C:/Program Files/Docker/Docker/resources/bin/lld-link"
+      - "C:/HaxeToolkit/haxe/lld-link.com"
+      - "C:/HaxeToolkit/haxe/lld-link.exe"
+      - "C:/HaxeToolkit/haxe/lld-link"
+      - "C:/HaxeToolkit/neko/lld-link.com"
+      - "C:/HaxeToolkit/neko/lld-link.exe"
+      - "C:/HaxeToolkit/neko/lld-link"
+      - "D:/Users/Administrator/Downloads/hashlink-1.15.0-win/lld-link.com"
+      - "D:/Users/Administrator/Downloads/hashlink-1.15.0-win/lld-link.exe"
+      - "D:/Users/Administrator/Downloads/hashlink-1.15.0-win/lld-link"
+      - "D:/Program Files/doxygen/bin/lld-link.com"
+      - "D:/Program Files/doxygen/bin/lld-link.exe"
+      - "D:/Program Files/doxygen/bin/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Users/Administrator/.cargo/bin/lld-link.com"
+      - "C:/Users/Administrator/.cargo/bin/lld-link.exe"
+      - "C:/Users/Administrator/.cargo/bin/lld-link"
+      - "C:/Users/Administrator/.local/bin/lld-link.com"
+      - "C:/Users/Administrator/.local/bin/lld-link.exe"
+      - "C:/Users/Administrator/.local/bin/lld-link"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/Scripts/lld-link.com"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/Scripts/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/Scripts/lld-link"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/lld-link.com"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/lld-link"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Launcher/lld-link.com"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Launcher/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Launcher/lld-link"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/Administrator/AppData/Local/JetBrains/Toolbox/scripts/lld-link.com"
+      - "C:/Users/Administrator/AppData/Local/JetBrains/Toolbox/scripts/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Local/JetBrains/Toolbox/scripts/lld-link"
+      - "C:/Users/Administrator/.dotnet/tools/lld-link.com"
+      - "C:/Users/Administrator/.dotnet/tools/lld-link.exe"
+      - "C:/Users/Administrator/.dotnet/tools/lld-link"
+      - "C:/Users/Administrator/AppData/Local/Python/bin/lld-link.com"
+      - "C:/Users/Administrator/AppData/Local/Python/bin/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Local/Python/bin/lld-link"
+      - "C:/Users/Administrator/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/Administrator/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Roaming/npm/lld-link"
+      - "C:/Users/Administrator/AppData/Local/GitHubDesktop/bin/lld-link.com"
+      - "C:/Users/Administrator/AppData/Local/GitHubDesktop/bin/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Local/GitHubDesktop/bin/lld-link"
+      - "D:/Program Files/Microsoft VS Code/bin/lld-link.com"
+      - "D:/Program Files/Microsoft VS Code/bin/lld-link.exe"
+      - "D:/Program Files/Microsoft VS Code/bin/lld-link"
+      - "D:/Program Files/Antigravity/bin/lld-link.com"
+      - "D:/Program Files/Antigravity/bin/lld-link.exe"
+      - "D:/Program Files/Antigravity/bin/lld-link"
+      - "D:/Program Files/CodeBuddy CN/bin/lld-link.com"
+      - "D:/Program Files/CodeBuddy CN/bin/lld-link.exe"
+      - "D:/Program Files/CodeBuddy CN/bin/lld-link"
+      - "D:/Program Files/roblox_dev/lld-link.com"
+      - "D:/Program Files/roblox_dev/lld-link.exe"
+      - "D:/Program Files/roblox_dev/lld-link"
+      - "C:/Users/Administrator/.pesde/bin/lld-link.com"
+      - "C:/Users/Administrator/.pesde/bin/lld-link.exe"
+      - "C:/Users/Administrator/.pesde/bin/lld-link"
+      - "C:/Users/Administrator/.aftman/bin/lld-link.com"
+      - "C:/Users/Administrator/.aftman/bin/lld-link.exe"
+      - "C:/Users/Administrator/.aftman/bin/lld-link"
+      - "C:/Users/Administrator/AppData/Local/Programs/Antigravity IDE/bin/lld-link.com"
+      - "C:/Users/Administrator/AppData/Local/Programs/Antigravity IDE/bin/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Local/Programs/Antigravity IDE/bin/lld-link"
+      - "C:/Users/Administrator/AppData/Local/Programs/mongosh/lld-link.com"
+      - "C:/Users/Administrator/AppData/Local/Programs/mongosh/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Local/Programs/mongosh/lld-link"
+      - "D:/workspace/flutter_projects/sdks/flutter/bin/lld-link.com"
+      - "D:/workspace/flutter_projects/sdks/flutter/bin/lld-link.exe"
+      - "D:/workspace/flutter_projects/sdks/flutter/bin/lld-link"
+      - "C:/Users/Administrator/AppData/Local/UGit/app-5.55.1/resources/app/git/cmd/lld-link.com"
+      - "C:/Users/Administrator/AppData/Local/UGit/app-5.55.1/resources/app/git/cmd/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Local/UGit/app-5.55.1/resources/app/git/cmd/lld-link"
+      - "C:/Users/Administrator/AppData/Local/UGit/bin/lld-link.com"
+      - "C:/Users/Administrator/AppData/Local/UGit/bin/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Local/UGit/bin/lld-link"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/bin/lld-link.com"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/bin/lld-link.exe"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/bin/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "D:\\Program Files\\cursor\\resources\\app\\bin"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "D:\\Program Files\\nodejs\\"
+        - "D:\\Program Files\\TortoiseGit\\bin"
+        - "D:\\Program Files\\Sunshine"
+        - "D:\\Program Files\\Sunshine\\tools"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\HaxeToolkit\\haxe"
+        - "C:\\HaxeToolkit\\neko"
+        - "D:\\Users\\Administrator\\Downloads\\hashlink-1.15.0-win"
+        - "D:\\Program Files\\doxygen\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\Administrator\\.cargo\\bin"
+        - "C:\\Users\\Administrator\\.local\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Administrator\\AppData\\Local\\JetBrains\\Toolbox\\scripts"
+        - "C:\\Users\\Administrator\\.dotnet\\tools"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Python\\bin"
+        - "D:\\Program Files\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Administrator\\AppData\\Local\\GitHubDesktop\\bin"
+        - "D:\\Program Files\\Microsoft VS Code\\bin"
+        - "D:\\Program Files\\Antigravity\\bin"
+        - "D:\\Program Files\\CodeBuddy CN\\bin"
+        - "D:\\Program Files\\roblox_dev"
+        - "C:\\Users\\Administrator\\.pesde\\bin"
+        - "C:\\Users\\Administrator\\.aftman\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Antigravity IDE\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\mongosh\\"
+        - "D:\\workspace\\flutter_projects\\sdks\\flutter\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\UGit\\app-5.55.1\\resources\\app\\git\\cmd"
+        - "C:\\Users\\Administrator\\AppData\\Local\\UGit\\bin"
+        - "D:\\Users\\Administrator\\Downloads\\cmake-4.5.1-windows-x86_64\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:30 (project)"
+    mode: "program"
+    variable: "CMAKE_LINKER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "D:/Program Files/cursor/resources/app/bin/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "D:/Program Files/nodejs/"
+      - "D:/Program Files/TortoiseGit/bin/"
+      - "D:/Program Files/Sunshine/"
+      - "D:/Program Files/Sunshine/tools/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/HaxeToolkit/haxe/"
+      - "C:/HaxeToolkit/neko/"
+      - "D:/Users/Administrator/Downloads/hashlink-1.15.0-win/"
+      - "D:/Program Files/doxygen/bin/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/Administrator/.cargo/bin/"
+      - "C:/Users/Administrator/.local/bin/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/Scripts/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Administrator/AppData/Local/JetBrains/Toolbox/scripts/"
+      - "C:/Users/Administrator/.dotnet/tools/"
+      - "C:/Users/Administrator/AppData/Local/Python/bin/"
+      - "C:/Users/Administrator/AppData/Roaming/npm/"
+      - "C:/Users/Administrator/AppData/Local/GitHubDesktop/bin/"
+      - "D:/Program Files/Microsoft VS Code/bin/"
+      - "D:/Program Files/Antigravity/bin/"
+      - "D:/Program Files/CodeBuddy CN/bin/"
+      - "D:/Program Files/roblox_dev/"
+      - "C:/Users/Administrator/.pesde/bin/"
+      - "C:/Users/Administrator/.aftman/bin/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Antigravity IDE/bin/"
+      - "C:/Users/Administrator/AppData/Local/Programs/mongosh/"
+      - "D:/workspace/flutter_projects/sdks/flutter/bin/"
+      - "C:/Users/Administrator/AppData/Local/UGit/app-5.55.1/resources/app/git/cmd/"
+      - "C:/Users/Administrator/AppData/Local/UGit/bin/"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/link.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "D:\\Program Files\\cursor\\resources\\app\\bin"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "D:\\Program Files\\nodejs\\"
+        - "D:\\Program Files\\TortoiseGit\\bin"
+        - "D:\\Program Files\\Sunshine"
+        - "D:\\Program Files\\Sunshine\\tools"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\HaxeToolkit\\haxe"
+        - "C:\\HaxeToolkit\\neko"
+        - "D:\\Users\\Administrator\\Downloads\\hashlink-1.15.0-win"
+        - "D:\\Program Files\\doxygen\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\Administrator\\.cargo\\bin"
+        - "C:\\Users\\Administrator\\.local\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Administrator\\AppData\\Local\\JetBrains\\Toolbox\\scripts"
+        - "C:\\Users\\Administrator\\.dotnet\\tools"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Python\\bin"
+        - "D:\\Program Files\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Administrator\\AppData\\Local\\GitHubDesktop\\bin"
+        - "D:\\Program Files\\Microsoft VS Code\\bin"
+        - "D:\\Program Files\\Antigravity\\bin"
+        - "D:\\Program Files\\CodeBuddy CN\\bin"
+        - "D:\\Program Files\\roblox_dev"
+        - "C:\\Users\\Administrator\\.pesde\\bin"
+        - "C:\\Users\\Administrator\\.aftman\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Antigravity IDE\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\mongosh\\"
+        - "D:\\workspace\\flutter_projects\\sdks\\flutter\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\UGit\\app-5.55.1\\resources\\app\\git\\cmd"
+        - "C:\\Users\\Administrator\\AppData\\Local\\UGit\\bin"
+        - "D:\\Users\\Administrator\\Downloads\\cmake-4.5.1-windows-x86_64\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:30 (project)"
+    mode: "program"
+    variable: "CMAKE_MT"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "mt"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "D:/Program Files/cursor/resources/app/bin/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "D:/Program Files/nodejs/"
+      - "D:/Program Files/TortoiseGit/bin/"
+      - "D:/Program Files/Sunshine/"
+      - "D:/Program Files/Sunshine/tools/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/HaxeToolkit/haxe/"
+      - "C:/HaxeToolkit/neko/"
+      - "D:/Users/Administrator/Downloads/hashlink-1.15.0-win/"
+      - "D:/Program Files/doxygen/bin/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/Administrator/.cargo/bin/"
+      - "C:/Users/Administrator/.local/bin/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/Scripts/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Administrator/AppData/Local/JetBrains/Toolbox/scripts/"
+      - "C:/Users/Administrator/.dotnet/tools/"
+      - "C:/Users/Administrator/AppData/Local/Python/bin/"
+      - "C:/Users/Administrator/AppData/Roaming/npm/"
+      - "C:/Users/Administrator/AppData/Local/GitHubDesktop/bin/"
+      - "D:/Program Files/Microsoft VS Code/bin/"
+      - "D:/Program Files/Antigravity/bin/"
+      - "D:/Program Files/CodeBuddy CN/bin/"
+      - "D:/Program Files/roblox_dev/"
+      - "C:/Users/Administrator/.pesde/bin/"
+      - "C:/Users/Administrator/.aftman/bin/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Antigravity IDE/bin/"
+      - "C:/Users/Administrator/AppData/Local/Programs/mongosh/"
+      - "D:/workspace/flutter_projects/sdks/flutter/bin/"
+      - "C:/Users/Administrator/AppData/Local/UGit/app-5.55.1/resources/app/git/cmd/"
+      - "C:/Users/Administrator/AppData/Local/UGit/bin/"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/mt"
+      - "C:/Windows/System32/mt.com"
+      - "C:/Windows/System32/mt.exe"
+      - "C:/Windows/System32/mt"
+      - "C:/Windows/mt.com"
+      - "C:/Windows/mt.exe"
+      - "C:/Windows/mt"
+      - "C:/Windows/System32/wbem/mt.com"
+      - "C:/Windows/System32/wbem/mt.exe"
+      - "C:/Windows/System32/wbem/mt"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/mt"
+      - "C:/Windows/System32/OpenSSH/mt.com"
+      - "C:/Windows/System32/OpenSSH/mt.exe"
+      - "C:/Windows/System32/OpenSSH/mt"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/mt.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/mt.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/mt"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/mt"
+      - "D:/Program Files/cursor/resources/app/bin/mt.com"
+      - "D:/Program Files/cursor/resources/app/bin/mt.exe"
+      - "D:/Program Files/cursor/resources/app/bin/mt"
+      - "C:/Program Files/dotnet/mt.com"
+      - "C:/Program Files/dotnet/mt.exe"
+      - "C:/Program Files/dotnet/mt"
+      - "C:/Program Files/Git/cmd/mt.com"
+      - "C:/Program Files/Git/cmd/mt.exe"
+      - "C:/Program Files/Git/cmd/mt"
+      - "D:/Program Files/nodejs/mt.com"
+      - "D:/Program Files/nodejs/mt.exe"
+      - "D:/Program Files/nodejs/mt"
+      - "D:/Program Files/TortoiseGit/bin/mt.com"
+      - "D:/Program Files/TortoiseGit/bin/mt.exe"
+      - "D:/Program Files/TortoiseGit/bin/mt"
+      - "D:/Program Files/Sunshine/mt.com"
+      - "D:/Program Files/Sunshine/mt.exe"
+      - "D:/Program Files/Sunshine/mt"
+      - "D:/Program Files/Sunshine/tools/mt.com"
+      - "D:/Program Files/Sunshine/tools/mt.exe"
+      - "D:/Program Files/Sunshine/tools/mt"
+      - "C:/Program Files/Docker/Docker/resources/bin/mt.com"
+      - "C:/Program Files/Docker/Docker/resources/bin/mt.exe"
+      - "C:/Program Files/Docker/Docker/resources/bin/mt"
+      - "C:/HaxeToolkit/haxe/mt.com"
+      - "C:/HaxeToolkit/haxe/mt.exe"
+      - "C:/HaxeToolkit/haxe/mt"
+      - "C:/HaxeToolkit/neko/mt.com"
+      - "C:/HaxeToolkit/neko/mt.exe"
+      - "C:/HaxeToolkit/neko/mt"
+      - "D:/Users/Administrator/Downloads/hashlink-1.15.0-win/mt.com"
+      - "D:/Users/Administrator/Downloads/hashlink-1.15.0-win/mt.exe"
+      - "D:/Users/Administrator/Downloads/hashlink-1.15.0-win/mt"
+      - "D:/Program Files/doxygen/bin/mt.com"
+      - "D:/Program Files/doxygen/bin/mt.exe"
+      - "D:/Program Files/doxygen/bin/mt"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/mt"
+      - "C:/Users/Administrator/.cargo/bin/mt.com"
+      - "C:/Users/Administrator/.cargo/bin/mt.exe"
+      - "C:/Users/Administrator/.cargo/bin/mt"
+      - "C:/Users/Administrator/.local/bin/mt.com"
+      - "C:/Users/Administrator/.local/bin/mt.exe"
+      - "C:/Users/Administrator/.local/bin/mt"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/Scripts/mt.com"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/Scripts/mt.exe"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/Scripts/mt"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/mt.com"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/mt.exe"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/mt"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Launcher/mt.com"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Launcher/mt.exe"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Launcher/mt"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/mt.com"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/mt.exe"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/mt"
+      - "C:/Users/Administrator/AppData/Local/JetBrains/Toolbox/scripts/mt.com"
+      - "C:/Users/Administrator/AppData/Local/JetBrains/Toolbox/scripts/mt.exe"
+      - "C:/Users/Administrator/AppData/Local/JetBrains/Toolbox/scripts/mt"
+      - "C:/Users/Administrator/.dotnet/tools/mt.com"
+      - "C:/Users/Administrator/.dotnet/tools/mt.exe"
+      - "C:/Users/Administrator/.dotnet/tools/mt"
+      - "C:/Users/Administrator/AppData/Local/Python/bin/mt.com"
+      - "C:/Users/Administrator/AppData/Local/Python/bin/mt.exe"
+      - "C:/Users/Administrator/AppData/Local/Python/bin/mt"
+      - "C:/Users/Administrator/AppData/Roaming/npm/mt.com"
+      - "C:/Users/Administrator/AppData/Roaming/npm/mt.exe"
+      - "C:/Users/Administrator/AppData/Roaming/npm/mt"
+      - "C:/Users/Administrator/AppData/Local/GitHubDesktop/bin/mt.com"
+      - "C:/Users/Administrator/AppData/Local/GitHubDesktop/bin/mt.exe"
+      - "C:/Users/Administrator/AppData/Local/GitHubDesktop/bin/mt"
+      - "D:/Program Files/Microsoft VS Code/bin/mt.com"
+      - "D:/Program Files/Microsoft VS Code/bin/mt.exe"
+      - "D:/Program Files/Microsoft VS Code/bin/mt"
+      - "D:/Program Files/Antigravity/bin/mt.com"
+      - "D:/Program Files/Antigravity/bin/mt.exe"
+      - "D:/Program Files/Antigravity/bin/mt"
+      - "D:/Program Files/CodeBuddy CN/bin/mt.com"
+      - "D:/Program Files/CodeBuddy CN/bin/mt.exe"
+      - "D:/Program Files/CodeBuddy CN/bin/mt"
+      - "D:/Program Files/roblox_dev/mt.com"
+      - "D:/Program Files/roblox_dev/mt.exe"
+      - "D:/Program Files/roblox_dev/mt"
+      - "C:/Users/Administrator/.pesde/bin/mt.com"
+      - "C:/Users/Administrator/.pesde/bin/mt.exe"
+      - "C:/Users/Administrator/.pesde/bin/mt"
+      - "C:/Users/Administrator/.aftman/bin/mt.com"
+      - "C:/Users/Administrator/.aftman/bin/mt.exe"
+      - "C:/Users/Administrator/.aftman/bin/mt"
+      - "C:/Users/Administrator/AppData/Local/Programs/Antigravity IDE/bin/mt.com"
+      - "C:/Users/Administrator/AppData/Local/Programs/Antigravity IDE/bin/mt.exe"
+      - "C:/Users/Administrator/AppData/Local/Programs/Antigravity IDE/bin/mt"
+      - "C:/Users/Administrator/AppData/Local/Programs/mongosh/mt.com"
+      - "C:/Users/Administrator/AppData/Local/Programs/mongosh/mt.exe"
+      - "C:/Users/Administrator/AppData/Local/Programs/mongosh/mt"
+      - "D:/workspace/flutter_projects/sdks/flutter/bin/mt.com"
+      - "D:/workspace/flutter_projects/sdks/flutter/bin/mt.exe"
+      - "D:/workspace/flutter_projects/sdks/flutter/bin/mt"
+      - "C:/Users/Administrator/AppData/Local/UGit/app-5.55.1/resources/app/git/cmd/mt.com"
+      - "C:/Users/Administrator/AppData/Local/UGit/app-5.55.1/resources/app/git/cmd/mt.exe"
+      - "C:/Users/Administrator/AppData/Local/UGit/app-5.55.1/resources/app/git/cmd/mt"
+      - "C:/Users/Administrator/AppData/Local/UGit/bin/mt.com"
+      - "C:/Users/Administrator/AppData/Local/UGit/bin/mt.exe"
+      - "C:/Users/Administrator/AppData/Local/UGit/bin/mt"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/bin/mt.com"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/bin/mt.exe"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/bin/mt"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "D:\\Program Files\\cursor\\resources\\app\\bin"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "D:\\Program Files\\nodejs\\"
+        - "D:\\Program Files\\TortoiseGit\\bin"
+        - "D:\\Program Files\\Sunshine"
+        - "D:\\Program Files\\Sunshine\\tools"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\HaxeToolkit\\haxe"
+        - "C:\\HaxeToolkit\\neko"
+        - "D:\\Users\\Administrator\\Downloads\\hashlink-1.15.0-win"
+        - "D:\\Program Files\\doxygen\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\Administrator\\.cargo\\bin"
+        - "C:\\Users\\Administrator\\.local\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Administrator\\AppData\\Local\\JetBrains\\Toolbox\\scripts"
+        - "C:\\Users\\Administrator\\.dotnet\\tools"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Python\\bin"
+        - "D:\\Program Files\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Administrator\\AppData\\Local\\GitHubDesktop\\bin"
+        - "D:\\Program Files\\Microsoft VS Code\\bin"
+        - "D:\\Program Files\\Antigravity\\bin"
+        - "D:\\Program Files\\CodeBuddy CN\\bin"
+        - "D:\\Program Files\\roblox_dev"
+        - "C:\\Users\\Administrator\\.pesde\\bin"
+        - "C:\\Users\\Administrator\\.aftman\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Antigravity IDE\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\mongosh\\"
+        - "D:\\workspace\\flutter_projects\\sdks\\flutter\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\UGit\\app-5.55.1\\resources\\app\\git\\cmd"
+        - "C:\\Users\\Administrator\\AppData\\Local\\UGit\\bin"
+        - "D:\\Users\\Administrator\\Downloads\\cmake-4.5.1-windows-x86_64\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:249 (find_program)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCCompiler.cmake:201 (include)"
+      - "CMakeLists.txt:30 (project)"
+    mode: "program"
+    variable: "CMAKE_AR"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lib"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "D:/Program Files/cursor/resources/app/bin/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "D:/Program Files/nodejs/"
+      - "D:/Program Files/TortoiseGit/bin/"
+      - "D:/Program Files/Sunshine/"
+      - "D:/Program Files/Sunshine/tools/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/HaxeToolkit/haxe/"
+      - "C:/HaxeToolkit/neko/"
+      - "D:/Users/Administrator/Downloads/hashlink-1.15.0-win/"
+      - "D:/Program Files/doxygen/bin/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/Administrator/.cargo/bin/"
+      - "C:/Users/Administrator/.local/bin/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/Scripts/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Administrator/AppData/Local/JetBrains/Toolbox/scripts/"
+      - "C:/Users/Administrator/.dotnet/tools/"
+      - "C:/Users/Administrator/AppData/Local/Python/bin/"
+      - "C:/Users/Administrator/AppData/Roaming/npm/"
+      - "C:/Users/Administrator/AppData/Local/GitHubDesktop/bin/"
+      - "D:/Program Files/Microsoft VS Code/bin/"
+      - "D:/Program Files/Antigravity/bin/"
+      - "D:/Program Files/CodeBuddy CN/bin/"
+      - "D:/Program Files/roblox_dev/"
+      - "C:/Users/Administrator/.pesde/bin/"
+      - "C:/Users/Administrator/.aftman/bin/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Antigravity IDE/bin/"
+      - "C:/Users/Administrator/AppData/Local/Programs/mongosh/"
+      - "D:/workspace/flutter_projects/sdks/flutter/bin/"
+      - "C:/Users/Administrator/AppData/Local/UGit/app-5.55.1/resources/app/git/cmd/"
+      - "C:/Users/Administrator/AppData/Local/UGit/bin/"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lib.com"
+    found: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lib.exe"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "D:\\Program Files\\cursor\\resources\\app\\bin"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "D:\\Program Files\\nodejs\\"
+        - "D:\\Program Files\\TortoiseGit\\bin"
+        - "D:\\Program Files\\Sunshine"
+        - "D:\\Program Files\\Sunshine\\tools"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\HaxeToolkit\\haxe"
+        - "C:\\HaxeToolkit\\neko"
+        - "D:\\Users\\Administrator\\Downloads\\hashlink-1.15.0-win"
+        - "D:\\Program Files\\doxygen\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\Administrator\\.cargo\\bin"
+        - "C:\\Users\\Administrator\\.local\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Administrator\\AppData\\Local\\JetBrains\\Toolbox\\scripts"
+        - "C:\\Users\\Administrator\\.dotnet\\tools"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Python\\bin"
+        - "D:\\Program Files\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Administrator\\AppData\\Local\\GitHubDesktop\\bin"
+        - "D:\\Program Files\\Microsoft VS Code\\bin"
+        - "D:\\Program Files\\Antigravity\\bin"
+        - "D:\\Program Files\\CodeBuddy CN\\bin"
+        - "D:\\Program Files\\roblox_dev"
+        - "C:\\Users\\Administrator\\.pesde\\bin"
+        - "C:\\Users\\Administrator\\.aftman\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Antigravity IDE\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\mongosh\\"
+        - "D:\\workspace\\flutter_projects\\sdks\\flutter\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\UGit\\app-5.55.1\\resources\\app\\git\\cmd"
+        - "C:\\Users\\Administrator\\AppData\\Local\\UGit\\bin"
+        - "D:\\Users\\Administrator\\Downloads\\cmake-4.5.1-windows-x86_64\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:541 (find_file)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:583 (CMAKE_DETERMINE_COMPILER_ID_WRITE)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:8 (CMAKE_DETERMINE_COMPILER_ID_BUILD)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:30 (project)"
+    mode: "file"
+    variable: "src_in"
+    description: "Path to a file."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "CMakeCXXCompilerId.cpp.in"
+    candidate_directories:
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/"
+    found: "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeCXXCompilerId.cpp.in"
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "D:\\Program Files\\cursor\\resources\\app\\bin"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "D:\\Program Files\\nodejs\\"
+        - "D:\\Program Files\\TortoiseGit\\bin"
+        - "D:\\Program Files\\Sunshine"
+        - "D:\\Program Files\\Sunshine\\tools"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\HaxeToolkit\\haxe"
+        - "C:\\HaxeToolkit\\neko"
+        - "D:\\Users\\Administrator\\Downloads\\hashlink-1.15.0-win"
+        - "D:\\Program Files\\doxygen\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\Administrator\\.cargo\\bin"
+        - "C:\\Users\\Administrator\\.local\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Administrator\\AppData\\Local\\JetBrains\\Toolbox\\scripts"
+        - "C:\\Users\\Administrator\\.dotnet\\tools"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Python\\bin"
+        - "D:\\Program Files\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Administrator\\AppData\\Local\\GitHubDesktop\\bin"
+        - "D:\\Program Files\\Microsoft VS Code\\bin"
+        - "D:\\Program Files\\Antigravity\\bin"
+        - "D:\\Program Files\\CodeBuddy CN\\bin"
+        - "D:\\Program Files\\roblox_dev"
+        - "C:\\Users\\Administrator\\.pesde\\bin"
+        - "C:\\Users\\Administrator\\.aftman\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Antigravity IDE\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\mongosh\\"
+        - "D:\\workspace\\flutter_projects\\sdks\\flutter\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\UGit\\app-5.55.1\\resources\\app\\git\\cmd"
+        - "C:\\Users\\Administrator\\AppData\\Local\\UGit\\bin"
+        - "D:\\Users\\Administrator\\Downloads\\cmake-4.5.1-windows-x86_64\\bin"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:17 (message)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCompilerId.cmake:64 (__determine_compiler_id_test)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:125 (CMAKE_DETERMINE_COMPILER_ID)"
+      - "CMakeLists.txt:30 (project)"
+    message: |
+      Compiling the CXX compiler identification source file "CMakeCXXCompilerId.cpp" succeeded.
+      Compiler:  
+      Build flags: 
+      Id flags:  
+      
+      The output was:
+      0
+      閫傜敤浜?.NET Framework MSBuild 鐗堟湰 17.14.40+3e7442088
+      鐢熸垚鍚姩鏃堕棿涓?2026/12/3 16:12:38銆?
+      
+      鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\4.5.1\\CompilerIdCXX\\CompilerIdCXX.vcxproj鈥?榛樿鐩爣)銆?
+      PrepareForBuild:
+        姝ｅ湪鍒涘缓鐩綍鈥淒ebug\\鈥濄€?
+        宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+        姝ｅ湪鍒涘缓鐩綍鈥淒ebug\\CompilerIdCXX.tlog\\鈥濄€?
+      InitializeBuildStatus:
+        姝ｅ湪鍒涘缓鈥淒ebug\\CompilerIdCXX.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+        姝ｅ湪瀵光€淒ebug\\CompilerIdCXX.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+      ClCompile:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /nologo /W0 /WX- /diagnostics:column /Od /D _MBCS /Gm- /EHsc /RTC1 /MDd /GS /fp:precise /Zc:wchar_t /Zc:forScope /Zc:inline /Fo"Debug\\\\" /Fd"Debug\\vc143.pdb" /external:W0 /Gd /TP /FC /errorReport:queue CMakeCXXCompilerId.cpp
+        CMakeCXXCompilerId.cpp
+      Link:
+        C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /ERRORREPORT:QUEUE /OUT:".\\CompilerIdCXX.exe" /INCREMENTAL:NO /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib comdlg32.lib advapi32.lib shell32.lib ole32.lib oleaut32.lib uuid.lib odbc32.lib odbccp32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /PDB:".\\CompilerIdCXX.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /DYNAMICBASE /NXCOMPAT /IMPLIB:".\\CompilerIdCXX.lib" /MACHINE:X64 Debug\\CMakeCXXCompilerId.obj
+        CompilerIdCXX.vcxproj -> D:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\4.5.1\\CompilerIdCXX\\CompilerIdCXX.exe
+      PostBuildEvent:
+        for %%i in (cl.exe) do @echo CMAKE_CXX_COMPILER=%%~$PATH:i
+        :VCEnd
+        CMAKE_CXX_COMPILER=C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\Hostx64\\x64\\cl.exe
+      FinalizeBuildStatus:
+        姝ｅ湪鍒犻櫎鏂囦欢鈥淒ebug\\CompilerIdCXX.tlog\\unsuccessfulbuild鈥濄€?
+        姝ｅ湪瀵光€淒ebug\\CompilerIdCXX.tlog\\CompilerIdCXX.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+      宸插畬鎴愮敓鎴愰」鐩€淒:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\4.5.1\\CompilerIdCXX\\CompilerIdCXX.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+      
+      宸叉垚鍔熺敓鎴愩€?
+          0 涓鍛?
+          0 涓敊璇?
+      
+      宸茬敤鏃堕棿 00:00:00.93
+      
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.exe"
+      
+      Compilation of the CXX compiler identification source "CMakeCXXCompilerId.cpp" produced "CompilerIdCXX.vcxproj"
+      
+      The CXX compiler identification is MSVC, found in:
+        D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/4.5.1/CompilerIdCXX/CompilerIdCXX.exe
+      
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:37 (find_program)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:64 (__resolve_tool_path)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeFindBinUtils.cmake:105 (__resolve_linker_path)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCXXCompiler.cmake:207 (include)"
+      - "CMakeLists.txt:30 (project)"
+    mode: "program"
+    variable: "_CMAKE_TOOL_WITH_PATH"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: false
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: false
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "lld-link"
+    candidate_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/"
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "D:/Program Files/cursor/resources/app/bin/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "D:/Program Files/nodejs/"
+      - "D:/Program Files/TortoiseGit/bin/"
+      - "D:/Program Files/Sunshine/"
+      - "D:/Program Files/Sunshine/tools/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/HaxeToolkit/haxe/"
+      - "C:/HaxeToolkit/neko/"
+      - "D:/Users/Administrator/Downloads/hashlink-1.15.0-win/"
+      - "D:/Program Files/doxygen/bin/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/Administrator/.cargo/bin/"
+      - "C:/Users/Administrator/.local/bin/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/Scripts/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Administrator/AppData/Local/JetBrains/Toolbox/scripts/"
+      - "C:/Users/Administrator/.dotnet/tools/"
+      - "C:/Users/Administrator/AppData/Local/Python/bin/"
+      - "C:/Users/Administrator/AppData/Roaming/npm/"
+      - "C:/Users/Administrator/AppData/Local/GitHubDesktop/bin/"
+      - "D:/Program Files/Microsoft VS Code/bin/"
+      - "D:/Program Files/Antigravity/bin/"
+      - "D:/Program Files/CodeBuddy CN/bin/"
+      - "D:/Program Files/roblox_dev/"
+      - "C:/Users/Administrator/.pesde/bin/"
+      - "C:/Users/Administrator/.aftman/bin/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Antigravity IDE/bin/"
+      - "C:/Users/Administrator/AppData/Local/Programs/mongosh/"
+      - "D:/workspace/flutter_projects/sdks/flutter/bin/"
+      - "C:/Users/Administrator/AppData/Local/UGit/app-5.55.1/resources/app/git/cmd/"
+      - "C:/Users/Administrator/AppData/Local/UGit/bin/"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/bin/"
+    searched_directories:
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.com"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link.exe"
+      - "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/lld-link"
+      - "C:/Windows/System32/lld-link.com"
+      - "C:/Windows/System32/lld-link.exe"
+      - "C:/Windows/System32/lld-link"
+      - "C:/Windows/lld-link.com"
+      - "C:/Windows/lld-link.exe"
+      - "C:/Windows/lld-link"
+      - "C:/Windows/System32/wbem/lld-link.com"
+      - "C:/Windows/System32/wbem/lld-link.exe"
+      - "C:/Windows/System32/wbem/lld-link"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/lld-link"
+      - "C:/Windows/System32/OpenSSH/lld-link.com"
+      - "C:/Windows/System32/OpenSSH/lld-link.exe"
+      - "C:/Windows/System32/OpenSSH/lld-link"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/lld-link"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/lld-link"
+      - "D:/Program Files/cursor/resources/app/bin/lld-link.com"
+      - "D:/Program Files/cursor/resources/app/bin/lld-link.exe"
+      - "D:/Program Files/cursor/resources/app/bin/lld-link"
+      - "C:/Program Files/dotnet/lld-link.com"
+      - "C:/Program Files/dotnet/lld-link.exe"
+      - "C:/Program Files/dotnet/lld-link"
+      - "C:/Program Files/Git/cmd/lld-link.com"
+      - "C:/Program Files/Git/cmd/lld-link.exe"
+      - "C:/Program Files/Git/cmd/lld-link"
+      - "D:/Program Files/nodejs/lld-link.com"
+      - "D:/Program Files/nodejs/lld-link.exe"
+      - "D:/Program Files/nodejs/lld-link"
+      - "D:/Program Files/TortoiseGit/bin/lld-link.com"
+      - "D:/Program Files/TortoiseGit/bin/lld-link.exe"
+      - "D:/Program Files/TortoiseGit/bin/lld-link"
+      - "D:/Program Files/Sunshine/lld-link.com"
+      - "D:/Program Files/Sunshine/lld-link.exe"
+      - "D:/Program Files/Sunshine/lld-link"
+      - "D:/Program Files/Sunshine/tools/lld-link.com"
+      - "D:/Program Files/Sunshine/tools/lld-link.exe"
+      - "D:/Program Files/Sunshine/tools/lld-link"
+      - "C:/Program Files/Docker/Docker/resources/bin/lld-link.com"
+      - "C:/Program Files/Docker/Docker/resources/bin/lld-link.exe"
+      - "C:/Program Files/Docker/Docker/resources/bin/lld-link"
+      - "C:/HaxeToolkit/haxe/lld-link.com"
+      - "C:/HaxeToolkit/haxe/lld-link.exe"
+      - "C:/HaxeToolkit/haxe/lld-link"
+      - "C:/HaxeToolkit/neko/lld-link.com"
+      - "C:/HaxeToolkit/neko/lld-link.exe"
+      - "C:/HaxeToolkit/neko/lld-link"
+      - "D:/Users/Administrator/Downloads/hashlink-1.15.0-win/lld-link.com"
+      - "D:/Users/Administrator/Downloads/hashlink-1.15.0-win/lld-link.exe"
+      - "D:/Users/Administrator/Downloads/hashlink-1.15.0-win/lld-link"
+      - "D:/Program Files/doxygen/bin/lld-link.com"
+      - "D:/Program Files/doxygen/bin/lld-link.exe"
+      - "D:/Program Files/doxygen/bin/lld-link"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/lld-link"
+      - "C:/Users/Administrator/.cargo/bin/lld-link.com"
+      - "C:/Users/Administrator/.cargo/bin/lld-link.exe"
+      - "C:/Users/Administrator/.cargo/bin/lld-link"
+      - "C:/Users/Administrator/.local/bin/lld-link.com"
+      - "C:/Users/Administrator/.local/bin/lld-link.exe"
+      - "C:/Users/Administrator/.local/bin/lld-link"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/Scripts/lld-link.com"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/Scripts/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/Scripts/lld-link"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/lld-link.com"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/lld-link"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Launcher/lld-link.com"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Launcher/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Launcher/lld-link"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/lld-link.com"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/lld-link"
+      - "C:/Users/Administrator/AppData/Local/JetBrains/Toolbox/scripts/lld-link.com"
+      - "C:/Users/Administrator/AppData/Local/JetBrains/Toolbox/scripts/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Local/JetBrains/Toolbox/scripts/lld-link"
+      - "C:/Users/Administrator/.dotnet/tools/lld-link.com"
+      - "C:/Users/Administrator/.dotnet/tools/lld-link.exe"
+      - "C:/Users/Administrator/.dotnet/tools/lld-link"
+      - "C:/Users/Administrator/AppData/Local/Python/bin/lld-link.com"
+      - "C:/Users/Administrator/AppData/Local/Python/bin/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Local/Python/bin/lld-link"
+      - "C:/Users/Administrator/AppData/Roaming/npm/lld-link.com"
+      - "C:/Users/Administrator/AppData/Roaming/npm/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Roaming/npm/lld-link"
+      - "C:/Users/Administrator/AppData/Local/GitHubDesktop/bin/lld-link.com"
+      - "C:/Users/Administrator/AppData/Local/GitHubDesktop/bin/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Local/GitHubDesktop/bin/lld-link"
+      - "D:/Program Files/Microsoft VS Code/bin/lld-link.com"
+      - "D:/Program Files/Microsoft VS Code/bin/lld-link.exe"
+      - "D:/Program Files/Microsoft VS Code/bin/lld-link"
+      - "D:/Program Files/Antigravity/bin/lld-link.com"
+      - "D:/Program Files/Antigravity/bin/lld-link.exe"
+      - "D:/Program Files/Antigravity/bin/lld-link"
+      - "D:/Program Files/CodeBuddy CN/bin/lld-link.com"
+      - "D:/Program Files/CodeBuddy CN/bin/lld-link.exe"
+      - "D:/Program Files/CodeBuddy CN/bin/lld-link"
+      - "D:/Program Files/roblox_dev/lld-link.com"
+      - "D:/Program Files/roblox_dev/lld-link.exe"
+      - "D:/Program Files/roblox_dev/lld-link"
+      - "C:/Users/Administrator/.pesde/bin/lld-link.com"
+      - "C:/Users/Administrator/.pesde/bin/lld-link.exe"
+      - "C:/Users/Administrator/.pesde/bin/lld-link"
+      - "C:/Users/Administrator/.aftman/bin/lld-link.com"
+      - "C:/Users/Administrator/.aftman/bin/lld-link.exe"
+      - "C:/Users/Administrator/.aftman/bin/lld-link"
+      - "C:/Users/Administrator/AppData/Local/Programs/Antigravity IDE/bin/lld-link.com"
+      - "C:/Users/Administrator/AppData/Local/Programs/Antigravity IDE/bin/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Local/Programs/Antigravity IDE/bin/lld-link"
+      - "C:/Users/Administrator/AppData/Local/Programs/mongosh/lld-link.com"
+      - "C:/Users/Administrator/AppData/Local/Programs/mongosh/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Local/Programs/mongosh/lld-link"
+      - "D:/workspace/flutter_projects/sdks/flutter/bin/lld-link.com"
+      - "D:/workspace/flutter_projects/sdks/flutter/bin/lld-link.exe"
+      - "D:/workspace/flutter_projects/sdks/flutter/bin/lld-link"
+      - "C:/Users/Administrator/AppData/Local/UGit/app-5.55.1/resources/app/git/cmd/lld-link.com"
+      - "C:/Users/Administrator/AppData/Local/UGit/app-5.55.1/resources/app/git/cmd/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Local/UGit/app-5.55.1/resources/app/git/cmd/lld-link"
+      - "C:/Users/Administrator/AppData/Local/UGit/bin/lld-link.com"
+      - "C:/Users/Administrator/AppData/Local/UGit/bin/lld-link.exe"
+      - "C:/Users/Administrator/AppData/Local/UGit/bin/lld-link"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/bin/lld-link.com"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/bin/lld-link.exe"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/bin/lld-link"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "D:\\Program Files\\cursor\\resources\\app\\bin"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "D:\\Program Files\\nodejs\\"
+        - "D:\\Program Files\\TortoiseGit\\bin"
+        - "D:\\Program Files\\Sunshine"
+        - "D:\\Program Files\\Sunshine\\tools"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\HaxeToolkit\\haxe"
+        - "C:\\HaxeToolkit\\neko"
+        - "D:\\Users\\Administrator\\Downloads\\hashlink-1.15.0-win"
+        - "D:\\Program Files\\doxygen\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\Administrator\\.cargo\\bin"
+        - "C:\\Users\\Administrator\\.local\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Administrator\\AppData\\Local\\JetBrains\\Toolbox\\scripts"
+        - "C:\\Users\\Administrator\\.dotnet\\tools"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Python\\bin"
+        - "D:\\Program Files\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Administrator\\AppData\\Local\\GitHubDesktop\\bin"
+        - "D:\\Program Files\\Microsoft VS Code\\bin"
+        - "D:\\Program Files\\Antigravity\\bin"
+        - "D:\\Program Files\\CodeBuddy CN\\bin"
+        - "D:\\Program Files\\roblox_dev"
+        - "C:\\Users\\Administrator\\.pesde\\bin"
+        - "C:\\Users\\Administrator\\.aftman\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Antigravity IDE\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\mongosh\\"
+        - "D:\\workspace\\flutter_projects\\sdks\\flutter\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\UGit\\app-5.55.1\\resources\\app\\git\\cmd"
+        - "C:\\Users\\Administrator\\AppData\\Local\\UGit\\bin"
+        - "D:\\Users\\Administrator\\Downloads\\cmake-4.5.1-windows-x86_64\\bin"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineRCCompiler.cmake:40 (find_program)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/Platform/Windows-MSVC.cmake:596 (enable_language)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/Platform/Windows-MSVC.cmake:569 (__windows_compiler_msvc_enable_rc)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/Platform/Windows-MSVC-C.cmake:5 (__windows_compiler_msvc)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeCInformation.cmake:48 (include)"
+      - "CMakeLists.txt:30 (project)"
+    mode: "program"
+    variable: "CMAKE_RC_COMPILER"
+    description: "RC compiler"
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "rc"
+    candidate_directories:
+      - "C:/Windows/System32/"
+      - "C:/Windows/"
+      - "C:/Windows/System32/wbem/"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/"
+      - "C:/Windows/System32/OpenSSH/"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "D:/Program Files/cursor/resources/app/bin/"
+      - "C:/Program Files/dotnet/"
+      - "C:/Program Files/Git/cmd/"
+      - "D:/Program Files/nodejs/"
+      - "D:/Program Files/TortoiseGit/bin/"
+      - "D:/Program Files/Sunshine/"
+      - "D:/Program Files/Sunshine/tools/"
+      - "C:/Program Files/Docker/Docker/resources/bin/"
+      - "C:/HaxeToolkit/haxe/"
+      - "C:/HaxeToolkit/neko/"
+      - "D:/Users/Administrator/Downloads/hashlink-1.15.0-win/"
+      - "D:/Program Files/doxygen/bin/"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "C:/Users/Administrator/.cargo/bin/"
+      - "C:/Users/Administrator/.local/bin/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/Scripts/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Launcher/"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/"
+      - "C:/Users/Administrator/AppData/Local/JetBrains/Toolbox/scripts/"
+      - "C:/Users/Administrator/.dotnet/tools/"
+      - "C:/Users/Administrator/AppData/Local/Python/bin/"
+      - "C:/Users/Administrator/AppData/Roaming/npm/"
+      - "C:/Users/Administrator/AppData/Local/GitHubDesktop/bin/"
+      - "D:/Program Files/Microsoft VS Code/bin/"
+      - "D:/Program Files/Antigravity/bin/"
+      - "D:/Program Files/CodeBuddy CN/bin/"
+      - "D:/Program Files/roblox_dev/"
+      - "C:/Users/Administrator/.pesde/bin/"
+      - "C:/Users/Administrator/.aftman/bin/"
+      - "C:/Users/Administrator/AppData/Local/Programs/Antigravity IDE/bin/"
+      - "C:/Users/Administrator/AppData/Local/Programs/mongosh/"
+      - "D:/workspace/flutter_projects/sdks/flutter/bin/"
+      - "C:/Users/Administrator/AppData/Local/UGit/app-5.55.1/resources/app/git/cmd/"
+      - "C:/Users/Administrator/AppData/Local/UGit/bin/"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/bin/"
+      - "C:/Program Files/bin/"
+      - "C:/Program Files/sbin/"
+      - "C:/Program Files/"
+      - "C:/Program Files (x86)/bin/"
+      - "C:/Program Files (x86)/sbin/"
+      - "C:/Program Files (x86)/"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/bin/"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/sbin/"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/"
+      - "C:/Program Files (x86)/test1/bin/"
+      - "C:/Program Files (x86)/test1/sbin/"
+      - "C:/Program Files (x86)/test1/"
+    searched_directories:
+      - "C:/Windows/System32/rc.com"
+      - "C:/Windows/System32/rc.exe"
+      - "C:/Windows/System32/rc"
+      - "C:/Windows/rc.com"
+      - "C:/Windows/rc.exe"
+      - "C:/Windows/rc"
+      - "C:/Windows/System32/wbem/rc.com"
+      - "C:/Windows/System32/wbem/rc.exe"
+      - "C:/Windows/System32/wbem/rc"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.com"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc.exe"
+      - "C:/Windows/System32/WindowsPowerShell/v1.0/rc"
+      - "C:/Windows/System32/OpenSSH/rc.com"
+      - "C:/Windows/System32/OpenSSH/rc.exe"
+      - "C:/Windows/System32/OpenSSH/rc"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/rc.com"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/rc.exe"
+      - "C:/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR/rc"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.com"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc.exe"
+      - "C:/Program Files (x86)/NVIDIA Corporation/PhysX/Common/rc"
+      - "D:/Program Files/cursor/resources/app/bin/rc.com"
+      - "D:/Program Files/cursor/resources/app/bin/rc.exe"
+      - "D:/Program Files/cursor/resources/app/bin/rc"
+      - "C:/Program Files/dotnet/rc.com"
+      - "C:/Program Files/dotnet/rc.exe"
+      - "C:/Program Files/dotnet/rc"
+      - "C:/Program Files/Git/cmd/rc.com"
+      - "C:/Program Files/Git/cmd/rc.exe"
+      - "C:/Program Files/Git/cmd/rc"
+      - "D:/Program Files/nodejs/rc.com"
+      - "D:/Program Files/nodejs/rc.exe"
+      - "D:/Program Files/nodejs/rc"
+      - "D:/Program Files/TortoiseGit/bin/rc.com"
+      - "D:/Program Files/TortoiseGit/bin/rc.exe"
+      - "D:/Program Files/TortoiseGit/bin/rc"
+      - "D:/Program Files/Sunshine/rc.com"
+      - "D:/Program Files/Sunshine/rc.exe"
+      - "D:/Program Files/Sunshine/rc"
+      - "D:/Program Files/Sunshine/tools/rc.com"
+      - "D:/Program Files/Sunshine/tools/rc.exe"
+      - "D:/Program Files/Sunshine/tools/rc"
+      - "C:/Program Files/Docker/Docker/resources/bin/rc.com"
+      - "C:/Program Files/Docker/Docker/resources/bin/rc.exe"
+      - "C:/Program Files/Docker/Docker/resources/bin/rc"
+      - "C:/HaxeToolkit/haxe/rc.com"
+      - "C:/HaxeToolkit/haxe/rc.exe"
+      - "C:/HaxeToolkit/haxe/rc"
+      - "C:/HaxeToolkit/neko/rc.com"
+      - "C:/HaxeToolkit/neko/rc.exe"
+      - "C:/HaxeToolkit/neko/rc"
+      - "D:/Users/Administrator/Downloads/hashlink-1.15.0-win/rc.com"
+      - "D:/Users/Administrator/Downloads/hashlink-1.15.0-win/rc.exe"
+      - "D:/Users/Administrator/Downloads/hashlink-1.15.0-win/rc"
+      - "D:/Program Files/doxygen/bin/rc.com"
+      - "D:/Program Files/doxygen/bin/rc.exe"
+      - "D:/Program Files/doxygen/bin/rc"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc.com"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc.exe"
+      - "C:/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/rc"
+      - "C:/Users/Administrator/.cargo/bin/rc.com"
+      - "C:/Users/Administrator/.cargo/bin/rc.exe"
+      - "C:/Users/Administrator/.cargo/bin/rc"
+      - "C:/Users/Administrator/.local/bin/rc.com"
+      - "C:/Users/Administrator/.local/bin/rc.exe"
+      - "C:/Users/Administrator/.local/bin/rc"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/Scripts/rc.com"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/Scripts/rc.exe"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/Scripts/rc"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/rc.com"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/rc.exe"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Python314/rc"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Launcher/rc.com"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Launcher/rc.exe"
+      - "C:/Users/Administrator/AppData/Local/Programs/Python/Launcher/rc"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/rc.com"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/rc.exe"
+      - "C:/Users/Administrator/AppData/Local/Microsoft/WindowsApps/rc"
+      - "C:/Users/Administrator/AppData/Local/JetBrains/Toolbox/scripts/rc.com"
+      - "C:/Users/Administrator/AppData/Local/JetBrains/Toolbox/scripts/rc.exe"
+      - "C:/Users/Administrator/AppData/Local/JetBrains/Toolbox/scripts/rc"
+      - "C:/Users/Administrator/.dotnet/tools/rc.com"
+      - "C:/Users/Administrator/.dotnet/tools/rc.exe"
+      - "C:/Users/Administrator/.dotnet/tools/rc"
+      - "C:/Users/Administrator/AppData/Local/Python/bin/rc.com"
+      - "C:/Users/Administrator/AppData/Local/Python/bin/rc.exe"
+      - "C:/Users/Administrator/AppData/Local/Python/bin/rc"
+      - "C:/Users/Administrator/AppData/Roaming/npm/rc.com"
+      - "C:/Users/Administrator/AppData/Roaming/npm/rc.exe"
+      - "C:/Users/Administrator/AppData/Roaming/npm/rc"
+      - "C:/Users/Administrator/AppData/Local/GitHubDesktop/bin/rc.com"
+      - "C:/Users/Administrator/AppData/Local/GitHubDesktop/bin/rc.exe"
+      - "C:/Users/Administrator/AppData/Local/GitHubDesktop/bin/rc"
+      - "D:/Program Files/Microsoft VS Code/bin/rc.com"
+      - "D:/Program Files/Microsoft VS Code/bin/rc.exe"
+      - "D:/Program Files/Microsoft VS Code/bin/rc"
+      - "D:/Program Files/Antigravity/bin/rc.com"
+      - "D:/Program Files/Antigravity/bin/rc.exe"
+      - "D:/Program Files/Antigravity/bin/rc"
+      - "D:/Program Files/CodeBuddy CN/bin/rc.com"
+      - "D:/Program Files/CodeBuddy CN/bin/rc.exe"
+      - "D:/Program Files/CodeBuddy CN/bin/rc"
+      - "D:/Program Files/roblox_dev/rc.com"
+      - "D:/Program Files/roblox_dev/rc.exe"
+      - "D:/Program Files/roblox_dev/rc"
+      - "C:/Users/Administrator/.pesde/bin/rc.com"
+      - "C:/Users/Administrator/.pesde/bin/rc.exe"
+      - "C:/Users/Administrator/.pesde/bin/rc"
+      - "C:/Users/Administrator/.aftman/bin/rc.com"
+      - "C:/Users/Administrator/.aftman/bin/rc.exe"
+      - "C:/Users/Administrator/.aftman/bin/rc"
+      - "C:/Users/Administrator/AppData/Local/Programs/Antigravity IDE/bin/rc.com"
+      - "C:/Users/Administrator/AppData/Local/Programs/Antigravity IDE/bin/rc.exe"
+      - "C:/Users/Administrator/AppData/Local/Programs/Antigravity IDE/bin/rc"
+      - "C:/Users/Administrator/AppData/Local/Programs/mongosh/rc.com"
+      - "C:/Users/Administrator/AppData/Local/Programs/mongosh/rc.exe"
+      - "C:/Users/Administrator/AppData/Local/Programs/mongosh/rc"
+      - "D:/workspace/flutter_projects/sdks/flutter/bin/rc.com"
+      - "D:/workspace/flutter_projects/sdks/flutter/bin/rc.exe"
+      - "D:/workspace/flutter_projects/sdks/flutter/bin/rc"
+      - "C:/Users/Administrator/AppData/Local/UGit/app-5.55.1/resources/app/git/cmd/rc.com"
+      - "C:/Users/Administrator/AppData/Local/UGit/app-5.55.1/resources/app/git/cmd/rc.exe"
+      - "C:/Users/Administrator/AppData/Local/UGit/app-5.55.1/resources/app/git/cmd/rc"
+      - "C:/Users/Administrator/AppData/Local/UGit/bin/rc.com"
+      - "C:/Users/Administrator/AppData/Local/UGit/bin/rc.exe"
+      - "C:/Users/Administrator/AppData/Local/UGit/bin/rc"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/bin/rc.com"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/bin/rc.exe"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/bin/rc"
+      - "C:/Program Files/bin/rc.com"
+      - "C:/Program Files/bin/rc.exe"
+      - "C:/Program Files/bin/rc"
+      - "C:/Program Files/sbin/rc.com"
+      - "C:/Program Files/sbin/rc.exe"
+      - "C:/Program Files/sbin/rc"
+      - "C:/Program Files/rc.com"
+      - "C:/Program Files/rc.exe"
+      - "C:/Program Files/rc"
+      - "C:/Program Files (x86)/bin/rc.com"
+      - "C:/Program Files (x86)/bin/rc.exe"
+      - "C:/Program Files (x86)/bin/rc"
+      - "C:/Program Files (x86)/sbin/rc.com"
+      - "C:/Program Files (x86)/sbin/rc.exe"
+      - "C:/Program Files (x86)/sbin/rc"
+      - "C:/Program Files (x86)/rc.com"
+      - "C:/Program Files (x86)/rc.exe"
+      - "C:/Program Files (x86)/rc"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/bin/rc.com"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/bin/rc.exe"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/bin/rc"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/sbin/rc.com"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/sbin/rc.exe"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/sbin/rc"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/rc.com"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/rc.exe"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/rc"
+      - "C:/Program Files (x86)/test1/bin/rc.com"
+      - "C:/Program Files (x86)/test1/bin/rc.exe"
+      - "C:/Program Files (x86)/test1/bin/rc"
+      - "C:/Program Files (x86)/test1/sbin/rc.com"
+      - "C:/Program Files (x86)/test1/sbin/rc.exe"
+      - "C:/Program Files (x86)/test1/sbin/rc"
+      - "C:/Program Files (x86)/test1/rc.com"
+      - "C:/Program Files (x86)/test1/rc.exe"
+      - "C:/Program Files (x86)/test1/rc"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR"
+        - "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common"
+        - "D:\\Program Files\\cursor\\resources\\app\\bin"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files\\Git\\cmd"
+        - "D:\\Program Files\\nodejs\\"
+        - "D:\\Program Files\\TortoiseGit\\bin"
+        - "D:\\Program Files\\Sunshine"
+        - "D:\\Program Files\\Sunshine\\tools"
+        - "C:\\Program Files\\Docker\\Docker\\resources\\bin"
+        - "C:\\HaxeToolkit\\haxe"
+        - "C:\\HaxeToolkit\\neko"
+        - "D:\\Users\\Administrator\\Downloads\\hashlink-1.15.0-win"
+        - "D:\\Program Files\\doxygen\\bin"
+        - "C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit\\"
+        - "C:\\Users\\Administrator\\.cargo\\bin"
+        - "C:\\Users\\Administrator\\.local\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Administrator\\AppData\\Local\\JetBrains\\Toolbox\\scripts"
+        - "C:\\Users\\Administrator\\.dotnet\\tools"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Python\\bin"
+        - "D:\\Program Files\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Roaming\\npm"
+        - "C:\\Users\\Administrator\\AppData\\Local\\GitHubDesktop\\bin"
+        - "D:\\Program Files\\Microsoft VS Code\\bin"
+        - "D:\\Program Files\\Antigravity\\bin"
+        - "D:\\Program Files\\CodeBuddy CN\\bin"
+        - "D:\\Program Files\\roblox_dev"
+        - "C:\\Users\\Administrator\\.pesde\\bin"
+        - "C:\\Users\\Administrator\\.aftman\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Antigravity IDE\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\Programs\\mongosh\\"
+        - "D:\\workspace\\flutter_projects\\sdks\\flutter\\bin"
+        - "C:\\Users\\Administrator\\AppData\\Local\\UGit\\app-5.55.1\\resources\\app\\git\\cmd"
+        - "C:\\Users\\Administrator\\AppData\\Local\\UGit\\bin"
+        - "D:\\Users\\Administrator\\Downloads\\cmake-4.5.1-windows-x86_64\\bin"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/test1"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "C:/Program Files"
+        - "C:/Program Files (x86)"
+        - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64"
+        - "C:/Program Files (x86)/test1"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:30 (project)"
+    checks:
+      - "Detecting C compiler ABI info"
+    directories:
+      source: "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-14zph7"
+      binary: "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-14zph7"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_C_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: 'D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-14zph7'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_d7d50.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        閫傜敤浜?.NET Framework MSBuild 鐗堟湰 17.14.40+3e7442088
+        鐢熸垚鍚姩鏃堕棿涓?2026/12/3 16:12:40銆?
+        
+        鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-14zph7\\cmTC_d7d50.vcxproj鈥?榛樿鐩爣)銆?
+        PrepareForBuild:
+          宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+          姝ｅ湪鍒涘缓鐩綍鈥淒:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-14zph7\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_d7d50.dir\\Debug\\cmTC_d7d50.tlog\\鈥濄€?
+        InitializeBuildStatus:
+          姝ｅ湪鍒涘缓鈥渃mTC_d7d50.dir\\Debug\\cmTC_d7d50.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_d7d50.dir\\Debug\\cmTC_d7d50.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_d7d50.dir\\Debug\\\\" /Fd"cmTC_d7d50.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "D:\\Users\\Administrator\\Downloads\\cmake-4.5.1-windows-x86_64\\share\\cmake-4.5\\Modules\\CMakeCCompilerABI.c"
+          鐢ㄤ簬 x64 鐨?Microsoft (R) C/C++ 浼樺寲缂栬瘧鍣?19.44.35227 鐗?
+          鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_d7d50.dir\\Debug\\\\" /Fd"cmTC_d7d50.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "D:\\Users\\Administrator\\Downloads\\cmake-4.5.1-windows-x86_64\\share\\cmake-4.5\\Modules\\CMakeCCompilerABI.c"
+          CMakeCCompilerABI.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-14zph7\\Debug\\cmTC_d7d50.exe" /INCREMENTAL /ILK:"cmTC_d7d50.dir\\Debug\\cmTC_d7d50.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-14zph7/Debug/cmTC_d7d50.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-14zph7/Debug/cmTC_d7d50.lib" /MACHINE:X64  /machine:x64 cmTC_d7d50.dir\\Debug\\CMakeCCompilerABI.obj
+          cmTC_d7d50.vcxproj -> D:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-14zph7\\Debug\\cmTC_d7d50.exe
+        FinalizeBuildStatus:
+          姝ｅ湪鍒犻櫎鏂囦欢鈥渃mTC_d7d50.dir\\Debug\\cmTC_d7d50.tlog\\unsuccessfulbuild鈥濄€?
+          姝ｅ湪瀵光€渃mTC_d7d50.dir\\Debug\\cmTC_d7d50.tlog\\cmTC_d7d50.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+        宸插畬鎴愮敓鎴愰」鐩€淒:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-14zph7\\cmTC_d7d50.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+        
+        宸叉垚鍔熺敓鎴愩€?
+            0 涓鍛?
+            0 涓敊璇?
+        
+        宸茬敤鏃堕棿 00:00:00.91
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:30 (project)"
+    message: |
+      Parsed C implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        link line: [  C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-14zph7\\Debug\\cmTC_d7d50.exe" /INCREMENTAL /ILK:"cmTC_d7d50.dir\\Debug\\cmTC_d7d50.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-14zph7/Debug/cmTC_d7d50.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-14zph7/Debug/cmTC_d7d50.lib" /MACHINE:X64  /machine:x64 cmTC_d7d50.dir\\Debug\\CMakeCCompilerABI.obj] ==> linker [C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe]
+        linker tool for 'C': C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe 
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeTestCCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:30 (project)"
+    message: |
+      Running the C compiler's linker: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.44.35227.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:123 (try_compile)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:30 (project)"
+    checks:
+      - "Detecting CXX compiler ABI info"
+    directories:
+      source: "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-38t68f"
+      binary: "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-38t68f"
+    cmakeVariables:
+      CMAKE_CXX_FLAGS: "/DWIN32 /D_WINDOWS /EHsc"
+      CMAKE_CXX_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_CXX_SCAN_FOR_MODULES: "OFF"
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_CXX_ABI_COMPILED"
+      cached: false
+      stdout: |
+        Change Dir: 'D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-38t68f'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_e9b18.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        閫傜敤浜?.NET Framework MSBuild 鐗堟湰 17.14.40+3e7442088
+        鐢熸垚鍚姩鏃堕棿涓?2026/12/3 16:12:41銆?
+        
+        鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-38t68f\\cmTC_e9b18.vcxproj鈥?榛樿鐩爣)銆?
+        PrepareForBuild:
+          宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+          姝ｅ湪鍒涘缓鐩綍鈥淒:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-38t68f\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_e9b18.dir\\Debug\\cmTC_e9b18.tlog\\鈥濄€?
+        InitializeBuildStatus:
+          姝ｅ湪鍒涘缓鈥渃mTC_e9b18.dir\\Debug\\cmTC_e9b18.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_e9b18.dir\\Debug\\cmTC_e9b18.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /Fo"cmTC_e9b18.dir\\Debug\\\\" /Fd"cmTC_e9b18.dir\\Debug\\vc143.pdb" /external:W1 /TP /errorReport:queue "D:\\Users\\Administrator\\Downloads\\cmake-4.5.1-windows-x86_64\\share\\cmake-4.5\\Modules\\CMakeCXXCompilerABI.cpp"
+          鐢ㄤ簬 x64 鐨?Microsoft (R) C/C++ 浼樺寲缂栬瘧鍣?19.44.35227 鐗?
+          鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /EHsc /RTC1 /MDd /Fo"cmTC_e9b18.dir\\Debug\\\\" /Fd"cmTC_e9b18.dir\\Debug\\vc143.pdb" /external:W1 /TP /errorReport:queue "D:\\Users\\Administrator\\Downloads\\cmake-4.5.1-windows-x86_64\\share\\cmake-4.5\\Modules\\CMakeCXXCompilerABI.cpp"
+          CMakeCXXCompilerABI.cpp
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-38t68f\\Debug\\cmTC_e9b18.exe" /INCREMENTAL /ILK:"cmTC_e9b18.dir\\Debug\\cmTC_e9b18.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-38t68f/Debug/cmTC_e9b18.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-38t68f/Debug/cmTC_e9b18.lib" /MACHINE:X64  /machine:x64 cmTC_e9b18.dir\\Debug\\CMakeCXXCompilerABI.obj
+          cmTC_e9b18.vcxproj -> D:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-38t68f\\Debug\\cmTC_e9b18.exe
+        FinalizeBuildStatus:
+          姝ｅ湪鍒犻櫎鏂囦欢鈥渃mTC_e9b18.dir\\Debug\\cmTC_e9b18.tlog\\unsuccessfulbuild鈥濄€?
+          姝ｅ湪瀵光€渃mTC_e9b18.dir\\Debug\\cmTC_e9b18.tlog\\cmTC_e9b18.lastbuildstate鈥濇墽琛?Touch 浠诲姟銆?
+        宸插畬鎴愮敓鎴愰」鐩€淒:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-38t68f\\cmTC_e9b18.vcxproj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+        
+        宸叉垚鍔熺敓鎴愩€?
+            0 涓鍛?
+            0 涓敊璇?
+        
+        宸茬敤鏃堕棿 00:00:00.72
+        
+      exitCode: 0
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:291 (message)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:30 (project)"
+    message: |
+      Parsed CXX implicit link information:
+        link line regex: [^( *|.*[/\\])(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
+        linker tool regex: [^[ 	]*(->|"|[0-9]+>[ 	-]*Build:[ 	0-9]+ ms[ 	]*)?[ 	]*(([^"]*[/\\])?(ld[0-9]*(|\\.[a-rt-z][a-z]*|\\.s[a-np-z][a-z]*|\\.so[a-z]+)|link\\.exe|lld-link(\\.exe)?))("|,| |$)]
+        link line: [  C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-38t68f\\Debug\\cmTC_e9b18.exe" /INCREMENTAL /ILK:"cmTC_e9b18.dir\\Debug\\cmTC_e9b18.ilk" /NOLOGO kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-38t68f/Debug/cmTC_e9b18.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-38t68f/Debug/cmTC_e9b18.lib" /MACHINE:X64  /machine:x64 cmTC_e9b18.dir\\Debug\\CMakeCXXCompilerABI.obj] ==> linker [C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe]
+        linker tool for 'CXX': C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe 
+        implicit libs: []
+        implicit objs: []
+        implicit dirs: []
+        implicit fwks: []
+      
+      
+  -
+    kind: "message-v1"
+    backtrace:
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/Internal/CMakeDetermineLinkerId.cmake:41 (message)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeDetermineCompilerABI.cmake:337 (cmake_determine_linker_id)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CMakeTestCXXCompiler.cmake:26 (CMAKE_DETERMINE_COMPILER_ABI)"
+      - "CMakeLists.txt:30 (project)"
+    message: |
+      Running the CXX compiler's linker: "C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/HostX64/x64/link.exe" "-v"
+      Microsoft (R) Incremental Linker Version 14.44.35227.0
+      Copyright (C) Microsoft Corporation.  All rights reserved.
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/Internal/CheckSourceCompiles.cmake:84 (try_compile)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CheckCSourceCompiles.cmake:103 (cmake_check_source_compiles)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/FindThreads.cmake:160 (check_c_source_compiles)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/FindThreads.cmake:226 (_threads_check_libc)"
+      - "CMakeLists.txt:195 (find_package)"
+    checks:
+      - "Performing Test CMAKE_HAVE_LIBC_PTHREAD"
+    directories:
+      source: "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-svorxc"
+      binary: "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-svorxc"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_LIBC_PTHREAD"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-svorxc'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_99468.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        閫傜敤浜?.NET Framework MSBuild 鐗堟湰 17.14.40+3e7442088
+        鐢熸垚鍚姩鏃堕棿涓?2026/12/3 16:12:42銆?
+        
+        鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-svorxc\\cmTC_99468.vcxproj鈥?榛樿鐩爣)銆?
+        PrepareForBuild:
+          宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+          姝ｅ湪鍒涘缓鐩綍鈥淒:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-svorxc\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_99468.dir\\Debug\\cmTC_99468.tlog\\鈥濄€?
+        InitializeBuildStatus:
+          姝ｅ湪鍒涘缓鈥渃mTC_99468.dir\\Debug\\cmTC_99468.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_99468.dir\\Debug\\cmTC_99468.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_99468.dir\\Debug\\\\" /Fd"cmTC_99468.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "D:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-svorxc\\src.c"
+          鐢ㄤ簬 x64 鐨?Microsoft (R) C/C++ 浼樺寲缂栬瘧鍣?19.44.35227 鐗?
+          鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CMAKE_HAVE_LIBC_PTHREAD /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_99468.dir\\Debug\\\\" /Fd"cmTC_99468.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "D:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-svorxc\\src.c"
+          src.c
+        D:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-svorxc\\src.c(1,10): error C1083: 鏃犳硶鎵撳紑鍖呮嫭鏂囦欢: 鈥減thread.h鈥? No such file or directory [D:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-svorxc\\cmTC_99468.vcxproj]
+        宸插畬鎴愮敓鎴愰」鐩€淒:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-svorxc\\cmTC_99468.vcxproj鈥?榛樿鐩爣)鐨勬搷浣?- 澶辫触銆?
+        
+        鐢熸垚澶辫触銆?
+        
+        鈥淒:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-svorxc\\cmTC_99468.vcxproj鈥?榛樿鐩爣) (1) ->
+        (ClCompile 鐩爣) -> 
+          D:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-svorxc\\src.c(1,10): error C1083: 鏃犳硶鎵撳紑鍖呮嫭鏂囦欢: 鈥減thread.h鈥? No such file or directory [D:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-svorxc\\cmTC_99468.vcxproj]
+        
+            0 涓鍛?
+            1 涓敊璇?
+        
+        宸茬敤鏃堕棿 00:00:00.42
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CheckLibraryExists.cmake:142 (try_compile)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/FindThreads.cmake:238 (_threads_check_lib)"
+      - "CMakeLists.txt:195 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthreads"
+    directories:
+      source: "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-huwjlt"
+      binary: "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-huwjlt"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREADS_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-huwjlt'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_c3045.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        閫傜敤浜?.NET Framework MSBuild 鐗堟湰 17.14.40+3e7442088
+        鐢熸垚鍚姩鏃堕棿涓?2026/12/3 16:12:42銆?
+        
+        鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-huwjlt\\cmTC_c3045.vcxproj鈥?榛樿鐩爣)銆?
+        PrepareForBuild:
+          宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+          姝ｅ湪鍒涘缓鐩綍鈥淒:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-huwjlt\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_c3045.dir\\Debug\\cmTC_c3045.tlog\\鈥濄€?
+        InitializeBuildStatus:
+          姝ｅ湪鍒涘缓鈥渃mTC_c3045.dir\\Debug\\cmTC_c3045.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_c3045.dir\\Debug\\cmTC_c3045.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_c3045.dir\\Debug\\\\" /Fd"cmTC_c3045.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "D:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-huwjlt\\CheckFunctionExists.c"
+          鐢ㄤ簬 x64 鐨?Microsoft (R) C/C++ 浼樺寲缂栬瘧鍣?19.44.35227 鐗?
+          鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_c3045.dir\\Debug\\\\" /Fd"cmTC_c3045.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "D:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-huwjlt\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-huwjlt\\Debug\\cmTC_c3045.exe" /INCREMENTAL /ILK:"cmTC_c3045.dir\\Debug\\cmTC_c3045.ilk" /NOLOGO pthreads.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-huwjlt/Debug/cmTC_c3045.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-huwjlt/Debug/cmTC_c3045.lib" /MACHINE:X64  /machine:x64 cmTC_c3045.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: 鏃犳硶鎵撳紑鏂囦欢鈥減threads.lib鈥?[D:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-huwjlt\\cmTC_c3045.vcxproj]
+        宸插畬鎴愮敓鎴愰」鐩€淒:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-huwjlt\\cmTC_c3045.vcxproj鈥?榛樿鐩爣)鐨勬搷浣?- 澶辫触銆?
+        
+        鐢熸垚澶辫触銆?
+        
+        鈥淒:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-huwjlt\\cmTC_c3045.vcxproj鈥?榛樿鐩爣) (1) ->
+        (Link 鐩爣) -> 
+          LINK : fatal error LNK1104: 鏃犳硶鎵撳紑鏂囦欢鈥減threads.lib鈥?[D:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-huwjlt\\cmTC_c3045.vcxproj]
+        
+            0 涓鍛?
+            1 涓敊璇?
+        
+        宸茬敤鏃堕棿 00:00:00.56
+        
+      exitCode: 1
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/CheckLibraryExists.cmake:142 (try_compile)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/FindThreads.cmake:175 (check_library_exists)"
+      - "D:/Users/Administrator/Downloads/cmake-4.5.1-windows-x86_64/share/cmake-4.5/Modules/FindThreads.cmake:239 (_threads_check_lib)"
+      - "CMakeLists.txt:195 (find_package)"
+    checks:
+      - "Looking for pthread_create in pthread"
+    directories:
+      source: "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-q9j3z3"
+      binary: "D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-q9j3z3"
+    cmakeVariables:
+      CMAKE_CXX_STDLIB_MODULES_JSON: ""
+      CMAKE_C_FLAGS: "/DWIN32 /D_WINDOWS"
+      CMAKE_C_FLAGS_DEBUG: "/Zi /Ob0 /Od /RTC1"
+      CMAKE_EXE_LINKER_FLAGS: "/machine:x64"
+    buildResult:
+      variable: "CMAKE_HAVE_PTHREAD_CREATE"
+      cached: true
+      stdout: |
+        Change Dir: 'D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-q9j3z3'
+        
+        Run Build Command(s): "C:/Program Files/Microsoft Visual Studio/2022/Community/MSBuild/Current/Bin/amd64/MSBuild.exe" cmTC_4bc59.vcxproj /p:Configuration=Debug /p:Platform=x64 /p:VisualStudioVersion=17.0 /v:n
+        閫傜敤浜?.NET Framework MSBuild 鐗堟湰 17.14.40+3e7442088
+        鐢熸垚鍚姩鏃堕棿涓?2026/12/3 16:12:43銆?
+        
+        鑺傜偣 1 涓婄殑椤圭洰鈥淒:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-q9j3z3\\cmTC_4bc59.vcxproj鈥?榛樿鐩爣)銆?
+        PrepareForBuild:
+          宸插惎鐢ㄧ粨鏋勫寲杈撳嚭銆傜紪璇戝櫒璇婃柇鐨勬牸寮忚缃皢鍙嶆槧閿欒灞傛缁撴瀯銆傛湁鍏宠缁嗕俊鎭紝璇峰弬闃?https://aka.ms/cpp/structured-output銆?
+          姝ｅ湪鍒涘缓鐩綍鈥淒:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-q9j3z3\\Debug\\鈥濄€?
+          姝ｅ湪鍒涘缓鐩綍鈥渃mTC_4bc59.dir\\Debug\\cmTC_4bc59.tlog\\鈥濄€?
+        InitializeBuildStatus:
+          姝ｅ湪鍒涘缓鈥渃mTC_4bc59.dir\\Debug\\cmTC_4bc59.tlog\\unsuccessfulbuild鈥濓紝鍥犱负宸叉寚瀹氣€淎lwaysCreate鈥濄€?
+          姝ｅ湪瀵光€渃mTC_4bc59.dir\\Debug\\cmTC_4bc59.tlog\\unsuccessfulbuild鈥濇墽琛?Touch 浠诲姟銆?
+        ClCompile:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\CL.exe /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_4bc59.dir\\Debug\\\\" /Fd"cmTC_4bc59.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "D:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-q9j3z3\\CheckFunctionExists.c"
+          鐢ㄤ簬 x64 鐨?Microsoft (R) C/C++ 浼樺寲缂栬瘧鍣?19.44.35227 鐗?
+          鐗堟潈鎵€鏈?C) Microsoft Corporation銆備繚鐣欐墍鏈夋潈鍒┿€?
+          cl /c /Zi /W1 /WX- /diagnostics:column /Od /Ob0 /D _MBCS /D WIN32 /D _WINDOWS /D CHECK_FUNCTION_EXISTS=pthread_create /D _MBCS /D "CMAKE_INTDIR=\\"Debug\\"" /RTC1 /MDd /Fo"cmTC_4bc59.dir\\Debug\\\\" /Fd"cmTC_4bc59.dir\\Debug\\vc143.pdb" /external:W1 /TC /errorReport:queue "D:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-q9j3z3\\CheckFunctionExists.c"
+          CheckFunctionExists.c
+        Link:
+          C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\link.exe /OUT:"D:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-q9j3z3\\Debug\\cmTC_4bc59.exe" /INCREMENTAL /ILK:"cmTC_4bc59.dir\\Debug\\cmTC_4bc59.ilk" /NOLOGO pthread.lib kernel32.lib user32.lib gdi32.lib winspool.lib shell32.lib ole32.lib oleaut32.lib uuid.lib comdlg32.lib advapi32.lib /MANIFEST /MANIFESTUAC:"level='asInvoker' uiAccess='false'" /manifest:embed /DEBUG /PDB:"D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-q9j3z3/Debug/cmTC_4bc59.pdb" /SUBSYSTEM:CONSOLE /TLBID:1 /IMPLIB:"D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/CMakeFiles/CMakeScratch/TryCompile-q9j3z3/Debug/cmTC_4bc59.lib" /MACHINE:X64  /machine:x64 cmTC_4bc59.dir\\Debug\\CheckFunctionExists.obj
+        LINK : fatal error LNK1104: 鏃犳硶鎵撳紑鏂囦欢鈥減thread.lib鈥?[D:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-q9j3z3\\cmTC_4bc59.vcxproj]
+        宸插畬鎴愮敓鎴愰」鐩€淒:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-q9j3z3\\cmTC_4bc59.vcxproj鈥?榛樿鐩爣)鐨勬搷浣?- 澶辫触銆?
+        
+        鐢熸垚澶辫触銆?
+        
+        鈥淒:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-q9j3z3\\cmTC_4bc59.vcxproj鈥?榛樿鐩爣) (1) ->
+        (Link 鐩爣) -> 
+          LINK : fatal error LNK1104: 鏃犳硶鎵撳紑鏂囦欢鈥減thread.lib鈥?[D:\\workspace\\test\\doriax_test\\test1\\.doriax\\export\\desktop\\build\\CMakeFiles\\CMakeScratch\\TryCompile-q9j3z3\\cmTC_4bc59.vcxproj]
+        
+            0 涓鍛?
+            1 涓敊璇?
+        
+        宸茬敤鏃堕棿 00:00:00.53
+        
+      exitCode: 1
+...

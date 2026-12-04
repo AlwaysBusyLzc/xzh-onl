@@ -1,0 +1,19 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/cmake_install.cmake",
+		"D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/libs/sokol/cmake_install.cmake",
+		"D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/libs/lua/cmake_install.cmake",
+		"D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/libs/stb/cmake_install.cmake",
+		"D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/libs/soloud/cmake_install.cmake",
+		"D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/libs/tinyobjloader/cmake_install.cmake",
+		"D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/libs/tinygltf/cmake_install.cmake",
+		"D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/libs/tinyxml2/cmake_install.cmake",
+		"D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/libs/box2d/cmake_install.cmake",
+		"D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/libs/joltphysics/cmake_install.cmake",
+		"D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/libs/harfbuzz/cmake_install.cmake",
+		"D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/libs/sheenbidi/cmake_install.cmake",
+		"D:/workspace/test/doriax_test/test1/.doriax/export/desktop/build/libs/meshoptimizer/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

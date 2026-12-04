@@ -1,0 +1,6 @@
+# Build configuration for this machine only. Version control ignores .doriax/.
+exports:
+  desktop:
+    targetDir: D:/workspace/test/doriax_test/release
+build:
+  {}
